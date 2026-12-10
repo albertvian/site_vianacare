@@ -1,0 +1,5 @@
+Coloque aqui os arquivos de imagem do site:
+- logo.png (logo oficial, fundo transparente)
+- og-image.jpg (1200x630, imagem de compartilhamento)
+- hero.jpg, patrick.jpg, espaco-1.jpg... (fotos reais)
+Veja o plano.md, secao 6.
