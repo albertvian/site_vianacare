@@ -1,0 +1,2118 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- ===================== SEO ===================== -->
+  <title>Viana Care | Estomaterapia, ozonioterapia e Home Care em Belém e Ananindeua</title>
+  <meta name="description" content="Estomaterapia, ozonioterapia e Home Care em Belém e Ananindeua. Tratamento de feridas complexas, laserterapia, cuidadores 24h e suporte de urgência com ambulância. Mais de 20 anos de experiência.">
+  <meta name="theme-color" content="#223558">
+  <meta name="robots" content="index, follow">
+  <!-- Quando o site tiver domínio, descomente e ajuste: -->
+  <!-- <link rel="canonical" href="https://www.SEU-DOMINIO.com.br/"> -->
+
+  <!-- Open Graph (compartilhamento no WhatsApp, Facebook etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Viana Care">
+  <meta property="og:title" content="Viana Care | Estomaterapia, ozonioterapia e Home Care em Belém e Ananindeua">
+  <meta property="og:description" content="Cuidado especializado em feridas e cicatrização, Home Care, cuidadores 24h e suporte de urgência com ambulância em Belém e Ananindeua.">
+  <!-- OG IMAGE: crie assets/og-image.jpg (1200x630) e, com o domínio no ar, use a URL completa: https://www.SEU-DOMINIO.com.br/assets/og-image.jpg -->
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:image:alt" content="Logo da Viana Care — Excelência em Saúde e Serviços">
+  <!-- <meta property="og:url" content="https://www.SEU-DOMINIO.com.br/"> -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon: assets/favicon.png (cruz da logo oficial) -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+
+  <!-- Fontes (Fontsource via jsDelivr: sem rastreamento do Google Fonts) -->
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/montserrat@5/index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/inter@5/index.css">
+
+  <!-- Ordem das camadas CSS (precisa vir antes do Tailwind) -->
+  <style>@layer theme, base, components, utilities;</style>
+
+  <!-- Tailwind CSS v4 via CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-navy: var(--vc-navy);
+      --color-brand: var(--vc-blue);
+      --color-brand-dark: var(--vc-blueDark);
+      --color-leaf: var(--vc-green);
+      --color-leafdark: var(--vc-greenText);
+      --color-aqua: var(--vc-teal);
+      --color-mist: var(--vc-bg);
+      --color-ink: var(--vc-text);
+      --font-display: "Montserrat Variable", "Plus Jakarta Sans", system-ui, sans-serif;
+      --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+  </style>
+
+  <style>
+    /* ===================== CORES (valores iniciais; o CONFIG.colors no script sobrescreve) ===================== */
+    :root {
+      --vc-navy: #223558;      /* títulos, rodapé */
+      --vc-blue: #2058A0;      /* botões, links */
+      --vc-blueDark: #1A4A88;  /* hover dos botões */
+      --vc-green: #409860;     /* selos, ícones, confirmações */
+      --vc-greenText: #2E7A4B; /* verde escurecido para TEXTO (contraste AA) */
+      --vc-teal: #308078;      /* transições */
+      --vc-bg: #F4F6F5;        /* fundo */
+      --vc-card: #FFFFFF;      /* cards */
+      --vc-text: #1F2937;      /* texto */
+      --vc-danger: #B42318;    /* erros de formulário */
+      --notice-h: 0px;
+    }
+
+    /* Elementos com atributo hidden ficam sempre ocultos */
+    [hidden] { display: none !important; }
+    .no-js .faq-panel[hidden] { display: block !important; }
+
+    @layer base {
+      html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+      body { background: var(--vc-bg); color: var(--vc-text); font-family: "Inter Variable", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
+      h1, h2, h3, h4 { font-family: "Montserrat Variable", "Plus Jakarta Sans", system-ui, sans-serif; color: var(--vc-navy); line-height: 1.2; }
+      section[id] { scroll-margin-top: 7.75rem; }
+      :focus-visible { outline: 3px solid var(--vc-blue); outline-offset: 3px; border-radius: 6px; }
+      a { color: inherit; }
+    }
+
+    @layer components {
+      .container-vc { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: 1.25rem; }
+      @media (min-width: 640px) { .container-vc { padding-inline: 1.5rem; } }
+      @media (min-width: 1024px) { .container-vc { padding-inline: 2rem; } }
+
+      .section { padding-block: 4.5rem; }
+      @media (min-width: 1024px) { .section { padding-block: 6.5rem; } }
+
+      .skip-link { position: absolute; left: 1rem; top: -4rem; z-index: 100; background: var(--vc-navy); color: #fff; padding: .75rem 1rem; border-radius: .75rem; font-weight: 600; transition: top .2s; }
+      .skip-link:focus { top: 1rem; }
+
+      .eyebrow { font-size: .75rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--vc-greenText); }
+      .slogan { text-transform: uppercase; letter-spacing: .22em; font-size: .62rem; font-weight: 600; color: var(--vc-teal); }
+      .h2 { font-size: clamp(1.75rem, 1.2rem + 2vw, 2.5rem); font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
+      .lead { font-size: 1.0625rem; color: rgb(31 41 55 / .82); max-width: 42rem; }
+      .section-head { max-width: 46rem; margin-bottom: 3rem; }
+      .section-head.center { margin-inline: auto; text-align: center; }
+      .section-head.center .lead { margin-inline: auto; }
+      .section-head .h2 { margin-top: .6rem; }
+      .section-head .lead { margin-top: 1rem; }
+
+      .divider-gradient { display: block; width: 4.5rem; height: 4px; border-radius: 99px; margin-top: 1.1rem; background: linear-gradient(90deg, var(--vc-green), var(--vc-teal), var(--vc-blue)); }
+      .center .divider-gradient { margin-inline: auto; }
+
+      .ico { width: 1.5rem; height: 1.5rem; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+      .ico-xs { width: 1rem; height: 1rem; }
+      .ico-sm { width: 1.25rem; height: 1.25rem; }
+      .ico-lg { width: 1.75rem; height: 1.75rem; }
+
+      /* Botões */
+      .btn { white-space: nowrap; display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border-radius: 999px; padding: .8rem 1.4rem; font-weight: 600; font-size: .95rem; line-height: 1.2; text-decoration: none; cursor: pointer; border: 2px solid transparent; transition: background-color .2s, color .2s, border-color .2s, transform .2s, box-shadow .2s; }
+      .btn:hover { transform: translateY(-1px); }
+      .btn:disabled { opacity: .65; cursor: not-allowed; transform: none; }
+      .btn-primary { background: var(--vc-blue); color: #fff; box-shadow: 0 6px 18px -8px rgb(32 88 160 / .6); }
+      .btn-primary:hover { background: var(--vc-blueDark); }
+      .btn-outline { background: #fff; color: var(--vc-blue); border-color: rgb(32 88 160 / .35); }
+      .btn-outline:hover { border-color: var(--vc-blue); background: rgb(32 88 160 / .05); }
+      .btn-whatsapp { background: var(--vc-greenText); color: #fff; }
+      .btn-whatsapp:hover { background: #256640; }
+      .btn-white { background: #fff; color: var(--vc-navy); }
+      .btn-white:hover { background: #EAF2EE; }
+      .btn-ghost-white { background: transparent; color: #fff; border-color: rgb(255 255 255 / .7); }
+      .btn-ghost-white:hover { background: rgb(255 255 255 / .12); }
+      .btn-urgent { background: var(--vc-navy); color: #fff; }
+      .btn-urgent:hover { background: #18284A; }
+      .btn-sm { padding: .55rem 1rem; font-size: .875rem; }
+
+      /* Cards */
+      .card { background: var(--vc-card); border-radius: 1.25rem; border: 1px solid rgb(34 53 88 / .07); box-shadow: 0 1px 2px rgb(16 24 40 / .04), 0 12px 32px -18px rgb(34 53 88 / .22); }
+      .card-hover { transition: transform .25s, box-shadow .25s, border-color .25s; }
+      .card-hover:hover { transform: translateY(-4px); box-shadow: 0 2px 4px rgb(16 24 40 / .05), 0 22px 44px -20px rgb(34 53 88 / .32); border-color: rgb(64 152 96 / .25); }
+
+      .icon-bubble { display: inline-grid; place-items: center; width: 3.25rem; height: 3.25rem; border-radius: 1rem; background: rgb(64 152 96 / .12); color: var(--vc-greenText); }
+      .icon-bubble.blue { background: rgb(32 88 160 / .1); color: var(--vc-blue); }
+
+      .badge { display: inline-flex; align-items: center; gap: .5rem; padding: .55rem .9rem; border-radius: 999px; background: #fff; border: 1px solid rgb(64 152 96 / .28); color: var(--vc-navy); font-size: .85rem; font-weight: 600; box-shadow: 0 4px 14px -10px rgb(34 53 88 / .35); }
+      .badge .ico { color: var(--vc-green); }
+
+      .chip { display: inline-flex; align-items: center; gap: .35rem; font-size: .78rem; font-weight: 600; color: var(--vc-greenText); background: rgb(64 152 96 / .1); padding: .3rem .65rem; border-radius: 999px; }
+
+      /* Serviços */
+      .service-card { display: flex; flex-direction: column; padding: 1.6rem; height: 100%; }
+      .service-card h3 { font-size: 1.1rem; font-weight: 700; margin-top: .9rem; }
+      .service-card .eyebrow { margin-top: 1.1rem; font-size: .68rem; }
+      .service-card .eyebrow + h3 { margin-top: .3rem; }
+      .service-card p.desc { margin-top: .6rem; font-size: .94rem; color: rgb(31 41 55 / .8); }
+      .service-urgent { border: 1.5px solid rgb(34 53 88 / .25); background: linear-gradient(180deg, #fff, #F3F6FB); }
+      .service-urgent .icon-bubble { background: rgb(34 53 88 / .1); color: var(--vc-navy); }
+
+      /* Placeholders de imagem */
+      .ph-img { position: relative; display: grid; place-items: center; text-align: center; overflow: hidden; color: rgb(34 53 88 / .7); background:
+          radial-gradient(120% 80% at 0% 0%, rgb(64 152 96 / .22), transparent 60%),
+          radial-gradient(120% 80% at 100% 100%, rgb(32 88 160 / .22), transparent 60%),
+          linear-gradient(135deg, #E8F1EC, #E3EAF4); }
+      .ph-img .ph-label { display: flex; flex-direction: column; align-items: center; gap: .5rem; font-size: .85rem; font-weight: 600; padding: 1rem; }
+
+      /* Faixa com degradê da logo (overlay escuro garante contraste AA do texto branco) */
+      .bg-brand-gradient { background: linear-gradient(rgb(16 32 64 / .28), rgb(16 32 64 / .28)), linear-gradient(120deg, var(--vc-green) 0%, var(--vc-teal) 45%, var(--vc-blue) 100%); }
+
+      /* Navegação */
+      .site-header { transition: box-shadow .25s, background-color .25s; }
+      .site-header.is-scrolled { box-shadow: 0 8px 24px -18px rgb(34 53 88 / .45); background: rgb(255 255 255 / .97); }
+      .nav-link { position: relative; white-space: nowrap; font-size: .9rem; font-weight: 500; color: var(--vc-navy); padding: .4rem .1rem; text-decoration: none; }
+      .nav-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 2px; border-radius: 2px; background: var(--vc-green); transform: scaleX(0); transition: transform .2s; }
+      .nav-link:hover::after, .nav-link.is-active::after { transform: scaleX(1); }
+      .topbar-urgency { display: inline-flex; align-items: center; gap: .45rem; color: #fff; text-decoration: none; white-space: nowrap; padding: .2rem .6rem; border-radius: 999px; }
+      .topbar-urgency:hover { background: rgb(255 255 255 / .12); }
+      .pulse-dot { width: .5rem; height: .5rem; border-radius: 50%; background: var(--vc-green); box-shadow: 0 0 0 0 rgb(64 152 96 / .6); animation: pulse 2s infinite; }
+      @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgb(64 152 96 / .55); } 70% { box-shadow: 0 0 0 8px rgb(64 152 96 / 0); } 100% { box-shadow: 0 0 0 0 rgb(64 152 96 / 0); } }
+      .mobile-link { display: block; padding: .85rem 1rem; border-radius: .75rem; font-weight: 600; color: var(--vc-navy); text-decoration: none; }
+      .mobile-link:hover, .mobile-link.is-active { background: rgb(64 152 96 / .1); }
+
+      /* Logo */
+      .logo { display: inline-flex; align-items: center; text-decoration: none; }
+      .logo-fallback { display: inline-flex; align-items: center; gap: .65rem; }
+      .logo-word { display: flex; flex-direction: column; line-height: 1; }
+      .logo-name { font-family: "Montserrat Variable", system-ui, sans-serif; font-size: 1.45rem; letter-spacing: .02em; }
+      .logo-name b { font-weight: 600; color: var(--vc-navy); }
+      .logo-name span { font-weight: 400; color: var(--vc-blue); margin-left: .15rem; }
+      .logo-word .slogan { white-space: nowrap; margin-top: .3rem; font-size: .5rem; letter-spacing: .2em; }
+
+      /* Passos */
+      .step-num { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; font-family: "Montserrat Variable", system-ui, sans-serif; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--vc-green), var(--vc-blue)); box-shadow: 0 8px 20px -10px rgb(32 88 160 / .7); }
+
+      /* FAQ */
+      .faq-item { border-radius: 1rem; background: #fff; border: 1px solid rgb(34 53 88 / .08); }
+      .faq-trigger { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; text-align: left; padding: 1.15rem 1.25rem; font-weight: 600; color: var(--vc-navy); font-family: "Montserrat Variable", system-ui, sans-serif; font-size: 1rem; background: none; border: 0; cursor: pointer; border-radius: 1rem; }
+      .faq-trigger .faq-icon { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: rgb(64 152 96 / .12); color: var(--vc-greenText); transition: transform .25s; flex-shrink: 0; }
+      .faq-trigger[aria-expanded="true"] .faq-icon { transform: rotate(45deg); }
+      .faq-panel { padding: 0 1.25rem 1.25rem; color: rgb(31 41 55 / .85); }
+      .faq-panel p + p { margin-top: .75rem; }
+
+      /* Formulário */
+      .label { display: block; font-size: .88rem; font-weight: 600; color: var(--vc-navy); margin-bottom: .4rem; }
+      .label .req { color: var(--vc-danger); }
+      .label .opt { font-weight: 400; color: rgb(31 41 55 / .6); }
+      .field { width: 100%; border: 1.5px solid #CBD5D0; border-radius: .8rem; padding: .75rem .9rem; background: #fff; color: var(--vc-text); font-size: 1rem; transition: border-color .2s, box-shadow .2s; }
+      .field:hover { border-color: #9FB0A8; }
+      .field:focus-visible { outline: none; border-color: var(--vc-blue); box-shadow: 0 0 0 4px rgb(32 88 160 / .18); }
+      .field[aria-invalid="true"] { border-color: var(--vc-danger); }
+      .field:disabled { background: #F1F3F2; color: rgb(31 41 55 / .55); }
+      select.field { appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23223558' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right .8rem center; background-size: 1.1rem; padding-right: 2.5rem; }
+      .hint { font-size: .8rem; color: rgb(31 41 55 / .68); margin-top: .35rem; }
+      .error-msg { font-size: .82rem; color: var(--vc-danger); margin-top: .35rem; font-weight: 500; }
+      .radio-group { display: flex; flex-wrap: wrap; gap: .5rem; }
+      .radio-pill { position: relative; }
+      .radio-pill input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+      .radio-pill span { display: inline-flex; align-items: center; gap: .4rem; padding: .6rem 1rem; border-radius: 999px; border: 1.5px solid #CBD5D0; background: #fff; font-weight: 600; font-size: .9rem; color: var(--vc-navy); transition: all .2s; }
+      .radio-pill input:checked + span { border-color: var(--vc-green); background: rgb(64 152 96 / .12); color: var(--vc-greenText); }
+      .radio-pill input:focus-visible + span { outline: 3px solid var(--vc-blue); outline-offset: 2px; }
+      .radio-group[aria-invalid="true"] .radio-pill span { border-color: var(--vc-danger); }
+      .check { display: flex; gap: .75rem; align-items: flex-start; font-size: .88rem; }
+      .check input { width: 1.2rem; height: 1.2rem; margin-top: .15rem; accent-color: var(--vc-green); flex-shrink: 0; }
+      .hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }
+      .result { border-radius: 1rem; padding: 1rem 1.1rem; font-size: .95rem; }
+      .result:focus { outline: none; }
+      .result-success { background: rgb(64 152 96 / .1); border: 1px solid rgb(64 152 96 / .35); color: #1E4D31; }
+      .result-error { background: #FEF3F2; border: 1px solid #FECDCA; color: #7A271A; }
+      .result-info { background: rgb(32 88 160 / .07); border: 1px solid rgb(32 88 160 / .25); color: var(--vc-navy); }
+      .spinner { width: 1.1rem; height: 1.1rem; border-radius: 50%; border: 2.5px solid rgb(255 255 255 / .45); border-top-color: #fff; animation: spin .8s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+
+      /* Botões flutuantes */
+      .float-btn { position: fixed; z-index: 45; bottom: calc(1rem + var(--notice-h)); transition: bottom .25s, transform .2s; }
+      .float-wa { right: 1rem; display: inline-flex; align-items: center; gap: .5rem; background: var(--vc-greenText); color: #fff; border-radius: 999px; padding: .85rem; box-shadow: 0 12px 28px -10px rgb(46 122 75 / .8); text-decoration: none; font-weight: 600; }
+      .float-wa:hover { transform: translateY(-2px); background: #256640; }
+      .float-chat { left: 1rem; display: inline-flex; align-items: center; gap: .5rem; background: var(--vc-blue); color: #fff; border-radius: 999px; padding: .85rem; border: 0; cursor: pointer; box-shadow: 0 12px 28px -10px rgb(32 88 160 / .8); font-weight: 600; font-size: .9rem; }
+      .float-chat:hover { transform: translateY(-2px); background: var(--vc-blueDark); }
+      .float-label { display: none; padding-right: .35rem; }
+      @media (min-width: 640px) { .float-label { display: inline; } .float-wa, .float-chat { padding: .85rem 1.1rem; } }
+
+      /* Chatbot */
+      .chat-panel { position: fixed; z-index: 50; left: 1rem; bottom: calc(5.25rem + var(--notice-h)); width: min(23.5rem, calc(100vw - 2rem)); max-height: min(36rem, calc(100vh - 7.5rem - var(--notice-h))); display: flex; flex-direction: column; background: #fff; border-radius: 1.25rem; overflow: hidden; box-shadow: 0 24px 60px -20px rgb(34 53 88 / .55); border: 1px solid rgb(34 53 88 / .1); }
+      .chat-head { background: var(--vc-navy); color: #fff; padding: .9rem 1rem; display: flex; align-items: center; gap: .75rem; }
+      .chat-head h2 { color: #fff; font-size: 1rem; }
+      .chat-avatar { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: #fff; }
+      .chat-close { margin-left: auto; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: rgb(255 255 255 / .12); color: #fff; border: 0; cursor: pointer; }
+      .chat-close:hover { background: rgb(255 255 255 / .22); }
+      .chat-disclaimer { font-size: .72rem; background: rgb(64 152 96 / .1); color: #1E4D31; padding: .45rem 1rem; }
+      .chat-body { flex: 1; overflow-y: auto; padding: 1rem; background: var(--vc-bg); }
+      .chat-log { display: flex; flex-direction: column; gap: .6rem; list-style: none; margin: 0; padding: 0; }
+      .msg { max-width: 88%; padding: .65rem .85rem; border-radius: 1rem; font-size: .9rem; line-height: 1.45; }
+      .msg-bot { align-self: flex-start; background: #fff; color: var(--vc-text); border: 1px solid rgb(34 53 88 / .08); border-bottom-left-radius: .3rem; }
+      .msg-user { align-self: flex-end; background: var(--vc-blue); color: #fff; border-bottom-right-radius: .3rem; }
+      .msg-urgent { background: #FEF3F2; border: 1.5px solid #F04438; color: #7A271A; font-weight: 600; }
+      .msg ul { margin: .4rem 0 0; padding-left: 1.1rem; list-style: disc; }
+      .msg-actions { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .6rem; }
+      .msg-actions .btn { padding: .45rem .8rem; font-size: .8rem; }
+      .typing { align-self: flex-start; display: inline-flex; gap: .25rem; padding: .7rem .9rem; background: #fff; border-radius: 1rem; }
+      .typing span { width: .4rem; height: .4rem; border-radius: 50%; background: #9FB0A8; animation: blink 1s infinite; }
+      .typing span:nth-child(2) { animation-delay: .15s; } .typing span:nth-child(3) { animation-delay: .3s; }
+      @keyframes blink { 0%, 100% { opacity: .3; } 50% { opacity: 1; } }
+      .chat-quick { display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 1rem; border-top: 1px solid rgb(34 53 88 / .08); background: #fff; max-height: 9.5rem; overflow-y: auto; }
+      .quick-btn { font-size: .8rem; font-weight: 600; padding: .45rem .75rem; border-radius: 999px; border: 1.5px solid rgb(32 88 160 / .35); background: #fff; color: var(--vc-blue); cursor: pointer; }
+      .quick-btn:hover { background: rgb(32 88 160 / .07); border-color: var(--vc-blue); }
+      .quick-btn.urgent { border-color: rgb(34 53 88 / .45); color: var(--vc-navy); }
+      .chat-form { display: flex; gap: .5rem; padding: .7rem 1rem .9rem; background: #fff; }
+      .chat-form input { flex: 1; min-width: 0; border: 1.5px solid #CBD5D0; border-radius: 999px; padding: .6rem .9rem; font-size: .9rem; }
+      .chat-form input:focus-visible { outline: none; border-color: var(--vc-blue); box-shadow: 0 0 0 3px rgb(32 88 160 / .18); }
+      .chat-send { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--vc-blue); color: #fff; cursor: pointer; flex-shrink: 0; }
+
+      /* Aviso LGPD */
+      .notice { position: fixed; z-index: 44; left: 0; right: 0; bottom: 0; background: #fff; border-top: 1px solid rgb(34 53 88 / .12); box-shadow: 0 -10px 30px -20px rgb(34 53 88 / .4); }
+
+      /* Modal */
+      dialog.modal { width: min(46rem, calc(100vw - 2rem)); max-height: calc(100vh - 3rem); padding: 0; border: 0; border-radius: 1.25rem; box-shadow: 0 30px 80px -20px rgb(16 24 40 / .5); color: var(--vc-text); }
+      dialog.modal::backdrop { background: rgb(16 24 40 / .55); }
+      .modal-body h3 { font-size: 1rem; margin-top: 1.4rem; margin-bottom: .35rem; }
+      .modal-body p, .modal-body li { font-size: .92rem; color: rgb(31 41 55 / .88); }
+      .modal-body ul { list-style: disc; padding-left: 1.2rem; margin-top: .3rem; }
+
+      /* Rodapé */
+      .footer-link { color: #D6E2EF; text-decoration: none; }
+      .footer-link:hover { color: #fff; text-decoration: underline; }
+      .social-btn { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 1.5px solid currentColor; text-decoration: none; transition: background-color .2s, color .2s; }
+    }
+
+    /* Animações de entrada */
+    .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
+    .js .reveal.is-visible { opacity: 1; transform: none; }
+
+    /* Respeita quem prefere menos movimento */
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+      .js .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+
+  <!-- ===================== DADOS ESTRUTURADOS (SEO local) =====================
+       Quando tiver domínio, adicione também:
+       "url": "https://www.SEU-DOMINIO.com.br/",
+       "logo": "https://www.SEU-DOMINIO.com.br/assets/logo.png",
+       "image": "https://www.SEU-DOMINIO.com.br/assets/og-image.jpg"
+       Se alterar telefone/endereço no CONFIG, altere aqui também. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Viana Care",
+    "slogan": "Excelência em Saúde e Serviços",
+    "description": "Estomaterapia e tratamento de feridas complexas, ozonioterapia, laserterapia, saúde integrativa e regenerativa, Home Care, cuidadores 24h e suporte de urgência com remoção em ambulância em Belém e Ananindeua.",
+    "telephone": "+55-91-98124-3709",
+    "email": "vianacare77@gmail.com",
+    "taxID": "25.370.192/0001-59",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Passagem José de Alencar, 536 - Marambaia",
+      "addressLocality": "Belém",
+      "addressRegion": "PA",
+      "postalCode": "66620-620",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Belém" },
+      { "@type": "City", "name": "Ananindeua" }
+    ],
+    "contactPoint": [
+      { "@type": "ContactPoint", "telephone": "+55-91-98124-3709", "contactType": "customer service", "availableLanguage": "Portuguese" },
+      { "@type": "ContactPoint", "telephone": "+55-91-98190-3713", "contactType": "customer service", "availableLanguage": "Portuguese" }
+    ],
+    "employee": {
+      "@type": "Person",
+      "name": "Patrick do Nascimento Viana",
+      "jobTitle": "Enfermeiro — Responsável técnico (COREN-PA 000.386.868)"
+    },
+    "knowsAbout": ["Estomaterapia", "Tratamento de feridas complexas", "Ozonioterapia", "Laserterapia", "Fotobiomodulação", "Home Care", "Cuidador de idosos", "Saúde integrativa"],
+    "sameAs": [
+      "https://www.instagram.com/vianacare.belem",
+      "https://www.facebook.com/share/1E5SbUYaqA/?mibextid=wwXIfr"
+    ]
+  }
+  </script>
+</head>
+
+<body class="antialiased">
+  <!-- ===================== ÍCONES (sprite SVG, traço simples) ===================== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="vcGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#409860"/>
+        <stop offset=".5" stop-color="#308078"/>
+        <stop offset="1" stop-color="#2058A0"/>
+      </linearGradient>
+    </defs>
+    <!-- Cruz da logo (fallback): 4 quadrantes com casa+coração, ambulância, mãos+coração e círculo -->
+    <symbol id="vc-cross" viewBox="0 0 100 100">
+      <rect x="33" y="3" width="34" height="94" rx="12" fill="url(#vcGrad)"/>
+      <rect x="3" y="33" width="94" height="34" rx="12" fill="url(#vcGrad)"/>
+      <path d="M50 3v94M3 50h94" stroke="#fff" stroke-width="3"/>
+      <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+        <g transform="translate(34.5 34.5)"><path d="M1 6 6 1.8 11 6M2.6 5v6h6.8V5"/><path d="M6 9.6s-1.8-1.1-1.8-2.3a.95.95 0 0 1 1.8-.5.95.95 0 0 1 1.8.5C7.8 8.5 6 9.6 6 9.6Z" fill="#fff" stroke-width="1"/></g>
+        <g transform="translate(53.5 34.5)"><path d="M1 9.5V3.5h7v6M8 5.5h2.2L12 7.8v1.7"/><circle cx="3.4" cy="10" r="1.2"/><circle cx="9.6" cy="10" r="1.2"/><path d="M4.5 4.8v2.6M3.2 6.1h2.6"/></g>
+        <g transform="translate(34.5 53.5)"><path d="M1 7.5c1.6 2.6 3.2 3.6 5 3.6s3.4-1 5-3.6"/><path d="M6 6.4S3.8 5.1 3.8 3.6a1.1 1.1 0 0 1 2.2-.6 1.1 1.1 0 0 1 2.2.6C8.2 5.1 6 6.4 6 6.4Z" fill="#fff" stroke-width="1"/></g>
+        <g transform="translate(53.5 53.5)"><circle cx="6" cy="6" r="4.6"/></g>
+      </g>
+    </symbol>
+    <symbol id="i-wound" viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="M10 10h.01M14 14h.01M12 12h.01M10 14h.01M14 10h.01"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></symbol>
+    <symbol id="i-ozone" viewBox="0 0 24 24"><circle cx="12" cy="6.5" r="3.5"/><circle cx="6" cy="16.5" r="3.5"/><circle cx="18" cy="16.5" r="3.5"/><path d="M10.2 9.6 7.8 13.4M13.8 9.6l2.4 3.8"/></symbol>
+    <symbol id="i-laser" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M4.9 4.9 7 7M17 17l2.1 2.1M2.5 12h3M18.5 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M12 17.5s-3.5-2.1-3.5-4.4a1.9 1.9 0 0 1 3.5-1 1.9 1.9 0 0 1 3.5 1c0 2.3-3.5 4.4-3.5 4.4Z"/></symbol>
+    <symbol id="i-hands" viewBox="0 0 24 24"><path d="M12 10.5s-3.2-1.9-3.2-4a1.7 1.7 0 0 1 3.2-.9 1.7 1.7 0 0 1 3.2.9c0 2.1-3.2 4-3.2 4Z"/><path d="M2.5 14h2.8c1 0 2 .4 2.7 1.1l1.5 1.4H13a1.5 1.5 0 0 1 0 3H8.5"/><path d="M2.5 20.5h4l4.5 1 9-3.6a1.6 1.6 0 0 0-1.1-3l-4.4 1.4"/></symbol>
+    <symbol id="i-ambulance" viewBox="0 0 24 24"><path d="M2 17V8a1 1 0 0 1 1-1h11v10"/><path d="M14 10h4l3 3.5V17h-2"/><circle cx="7" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/><path d="M9 17h6"/><path d="M8 9.5v4M6 11.5h4"/></symbol>
+    <symbol id="i-course" viewBox="0 0 24 24"><path d="M22 9 12 4 2 9l10 5 10-5Z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/><path d="M22 9v5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21.5 16.6v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.6 3.9 2 2 0 0 1 3.6 1.7h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L7.6 9.5a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3.5 20.5 4.8 16.4A8.5 8.5 0 1 1 8 19.6Z"/><path d="M9.2 8.3c-.3 3.4 3 6.8 6.5 6.6l.9-1.5-2-1.1-.9.8a4.4 4.4 0 0 1-2.4-2.4l.8-.9-1-2-1.9.5Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3.5h2V21h3.5v-8.5H15l.5-3.5h-3V7a1 1 0 0 1 1-1H15Z"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M9 10h6M9 14h6M9 18h3"/></symbol>
+    <symbol id="i-heartpulse" viewBox="0 0 24 24"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6a5 5 0 1 1 7.5 6.6Z"/><path d="M3.5 12h4L9 9.5l2.5 5L13 12h7"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18.5 20a6.5 6.5 0 0 0-3-5.5"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 7.5 5-3 5 3-1.5-7.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 21s8-3.5 8-10V5l-8-3-8 3v6c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12Z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 24 24"><path d="M9 7H5.5A1.5 1.5 0 0 0 4 8.5V12a1.5 1.5 0 0 0 1.5 1.5H8V15a2 2 0 0 1-2 2M20 7h-3.5A1.5 1.5 0 0 0 15 8.5V12a1.5 1.5 0 0 0 1.5 1.5H19V15a2 2 0 0 1-2 2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M21 3 10 14"/><path d="m21 3-7 18-4-7-7-4 18-7Z"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7.5a3.5 3.5 0 0 0 0-7h-7a3.5 3.5 0 0 1 0-7H16"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+    <symbol id="i-hospital" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 7v6M9 10h6M9 21v-4h6v4"/></symbol>
+  </svg>
+
+  <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- ===================== 01 · NAVBAR ===================== -->
+  <header id="siteHeader" class="site-header fixed inset-x-0 top-0 z-40 bg-white/90 backdrop-blur border-b border-navy/10">
+    <!-- Barra superior discreta com o contato de urgência -->
+    <div class="bg-navy text-white text-xs sm:text-[0.8rem]">
+      <div class="container-vc h-9 flex items-center justify-center sm:justify-between gap-4">
+        <p class="hidden sm:block text-white/85">Atendimento em todos os bairros de Belém e Ananindeua/PA</p>
+        <a class="topbar-urgency" data-link="tel-main" href="tel:+5591981243709" aria-label="Urgência: ligar para (91) 98124-3709">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          Urgência: <strong data-bind="contacts.phoneMainDisplay">(91) 98124-3709</strong>
+        </a>
+      </div>
+    </div>
+    <nav class="container-vc h-20 flex items-center justify-between gap-4" aria-label="Navegação principal">
+      <a href="#inicio" class="logo" aria-label="Viana Care — voltar ao início">
+        <!-- LOGO: coloque o arquivo oficial em assets/logo.png (fundo transparente, ~400x120 px).
+             Enquanto o arquivo não existir, aparece automaticamente a versão em SVG/HTML abaixo. -->
+        <img src="assets/logo.png" alt="Viana Care — Excelência em Saúde e Serviços" class="h-12 w-auto" width="226" height="48" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+        <span class="logo-fallback" hidden>
+          <svg class="w-11 h-11" aria-hidden="true"><use href="#vc-cross"></use></svg>
+          <span class="logo-word">
+            <span class="logo-name"><b>VIANA</b><span>care</span></span>
+            <span class="slogan">Excelência em Saúde e Serviços</span>
+          </span>
+        </span>
+      </a>
+
+      <ul class="hidden xl:flex items-center gap-5" role="list">
+        <li><a class="nav-link" href="#inicio">Início</a></li>
+        <li><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li><a class="nav-link" href="#como-funciona">Como funciona</a></li>
+        <li><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        <li><a class="nav-link" href="#faq">FAQ</a></li>
+        <li><a class="nav-link" href="#agendar">Agendar</a></li>
+        <li><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a href="#agendar" class="btn btn-primary btn-sm hidden md:inline-flex">Agendar avaliação</a>
+        <button id="menuToggle" type="button" class="xl:hidden inline-grid place-items-center w-11 h-11 rounded-full border border-navy/15 text-navy" aria-expanded="false" aria-controls="mobileMenu" aria-label="Abrir menu">
+          <svg class="ico" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Menu mobile -->
+    <div id="mobileMenu" class="xl:hidden border-t border-navy/10 bg-white" hidden>
+      <div class="container-vc py-4">
+        <ul class="grid gap-1" role="list">
+          <li><a class="mobile-link nav-link" href="#inicio">Início</a></li>
+          <li><a class="mobile-link nav-link" href="#sobre">Sobre</a></li>
+          <li><a class="mobile-link nav-link" href="#servicos">Serviços</a></li>
+          <li><a class="mobile-link nav-link" href="#como-funciona">Como funciona</a></li>
+          <li><a class="mobile-link nav-link" href="#depoimentos">Depoimentos</a></li>
+          <li><a class="mobile-link nav-link" href="#faq">FAQ</a></li>
+          <li><a class="mobile-link nav-link" href="#agendar">Agendar</a></li>
+          <li><a class="mobile-link nav-link" href="#contato">Contato</a></li>
+        </ul>
+        <div class="grid sm:grid-cols-2 gap-3 mt-4">
+          <a href="#agendar" class="btn btn-primary">Agendar avaliação</a>
+          <a class="btn btn-outline" data-link="tel-main" href="tel:+5591981243709">
+            <svg class="ico ico-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
+            Urgência: <span data-bind="contacts.phoneMainDisplay">(91) 98124-3709</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo">
+
+    <!-- ===================== 02 · HERO ===================== -->
+    <section id="inicio" class="relative overflow-hidden pt-36 pb-16 lg:pt-44 lg:pb-24">
+      <!-- Cruz da logo como elemento gráfico sutil -->
+      <svg class="pointer-events-none absolute -right-24 top-4 w-[34rem] h-[34rem] opacity-[0.07] -z-10 sm:-right-10 hidden sm:block" aria-hidden="true"><use href="#vc-cross"></use></svg>
+      <div class="pointer-events-none absolute inset-0 -z-20" style="background: radial-gradient(60% 50% at 0% 0%, rgb(64 152 96 / .10), transparent 70%), radial-gradient(50% 50% at 100% 30%, rgb(32 88 160 / .10), transparent 70%);" aria-hidden="true"></div>
+
+      <div class="container-vc grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 reveal">
+          <p class="eyebrow">Enfermagem especializada · Belém e Ananindeua</p>
+          <h1 class="mt-4 text-[2.15rem] leading-[1.15] sm:text-5xl lg:text-[3.3rem] font-bold tracking-tight text-balance">
+            Cuidado especializado em feridas e cicatrização, <span class="text-brand">em casa ou no hospital</span>
+          </h1>
+          <p class="lead mt-6">
+            A Viana Care leva atendimento de enfermagem a todos os bairros de Belém e Ananindeua: tratamento de feridas complexas, terapias complementares, Home Care, cuidadores 24 horas e suporte de urgência com ambulância — com técnica, ética e acolhimento.
+          </p>
+          <div class="mt-8 flex flex-col sm:flex-row gap-3">
+            <a href="#agendar" class="btn btn-primary">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-calendar"></use></svg>
+              Agendar avaliação
+            </a>
+            <a class="btn btn-outline" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener">
+              <svg class="ico ico-sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+              Falar no WhatsApp
+            </a>
+          </div>
+          <ul class="mt-8 flex flex-wrap gap-2.5" role="list" aria-label="Diferenciais da Viana Care">
+            <li class="badge"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-award"></use></svg><span>+<span data-bind="business.yearsExperience">20</span> anos de experiência</span></li>
+            <li class="badge"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-home"></use></svg>Home Care e atendimento hospitalar</li>
+            <li class="badge"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-heartpulse"></use></svg>Enfermeiro especialista em feridas e cicatrização</li>
+            <li class="badge"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-ambulance"></use></svg>Suporte de urgência com ambulância</li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-5 reveal">
+          <div class="relative">
+            <!-- FOTO DO HERO: assets/hero.jpg
+                 Use foto sem feridas expostas e sem pacientes identificáveis (ou com autorização por escrito do paciente). -->
+            <img src="assets/hero.jpg" alt="Enfermeiro da Viana Care em atendimento domiciliar" class="card w-full aspect-[4/5] object-cover object-top rounded-[2rem]" width="853" height="1280" fetchpriority="high">
+            <div class="card absolute -left-3 sm:-left-8 bottom-10 px-4 py-3 flex items-center gap-3 max-w-[16rem]">
+              <span class="icon-bubble w-11 h-11"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <p class="text-sm font-semibold text-navy leading-snug">Domicílio, hospital ou clínica</p>
+            </div>
+            <div class="card absolute -right-2 sm:-right-6 top-8 px-4 py-3 max-w-[15rem]">
+              <p class="text-xs text-ink/70">Responsável técnico</p>
+              <p class="text-sm font-semibold text-navy leading-snug"><span data-bind="business.responsibleRole">Enfermeiro</span> · <span data-bind="business.coren">COREN-PA 000.386.868</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 03 · SOBRE ===================== -->
+    <section id="sobre" class="section bg-white">
+      <div class="container-vc grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 reveal">
+          <!-- FOTO DO PROFISSIONAL: assets/patrick.jpg -->
+          <figure class="relative">
+            <img src="assets/patrick.jpg" alt="Patrick do Nascimento Viana, enfermeiro e responsável técnico da Viana Care" class="w-full aspect-[4/5] object-cover rounded-[2rem]" loading="lazy" width="560" height="700">
+            <figcaption class="card absolute left-4 right-4 -bottom-6 sm:left-6 sm:right-auto px-5 py-4">
+              <p class="font-display font-bold text-navy" data-bind="business.responsible">Patrick do Nascimento Viana</p>
+              <p class="text-sm text-ink/75"><span data-bind="business.responsibleRole">Enfermeiro</span> · Responsável técnico · <span data-bind="business.coren">COREN-PA 000.386.868</span></p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="lg:col-span-7 reveal mt-6 lg:mt-0">
+          <p class="eyebrow">Sobre a Viana Care</p>
+          <h2 class="h2 mt-3">Mais de <span data-bind="business.yearsExperience">20</span> anos cuidando de pessoas em Belém</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <div class="mt-6 space-y-4 text-ink/85">
+            <p>
+              A Viana Care é conduzida pelo enfermeiro <strong class="text-navy">Patrick do Nascimento Viana</strong>, com mais de 20 anos de experiência no cuidado de pacientes em Belém. Ao longo dessa trajetória, dedicou-se ao tratamento de feridas complexas e à cicatrização, acompanhando pacientes e famílias em casa, no hospital e na clínica.
+            </p>
+            <p>
+              Nosso propósito é levar cuidado técnico e humano até onde o paciente está. Cada atendimento começa com uma avaliação individual e segue com um plano de cuidado pensado para a pessoa, para a família e para a rotina de cada casa.
+            </p>
+          </div>
+          <ul class="mt-8 grid sm:grid-cols-3 gap-4" role="list">
+            <li class="rounded-2xl bg-mist p-5">
+              <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+              <h3 class="mt-3 font-bold text-base">Cuidado técnico</h3>
+              <p class="mt-1 text-sm text-ink/75">Procedimentos realizados com critério e responsabilidade profissional.</p>
+            </li>
+            <li class="rounded-2xl bg-mist p-5">
+              <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-hands"></use></svg></span>
+              <h3 class="mt-3 font-bold text-base">Acolhimento</h3>
+              <p class="mt-1 text-sm text-ink/75">Escuta atenta ao paciente e orientação à família em cada etapa.</p>
+            </li>
+            <li class="rounded-2xl bg-mist p-5">
+              <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-clipboard"></use></svg></span>
+              <h3 class="mt-3 font-bold text-base">Transparência</h3>
+              <p class="mt-1 text-sm text-ink/75">Informações claras sobre o plano de cuidado, sem promessas de resultado.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 04 · SERVIÇOS (cards gerados a partir de CONFIG.SERVICES) ===================== -->
+    <section id="servicos" class="section">
+      <div class="container-vc">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Serviços</p>
+          <h2 class="h2">Cuidado especializado para cada necessidade</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <p class="lead">Escolha o serviço e solicite uma avaliação. As terapias complementares são indicadas somente após avaliação profissional individual.</p>
+        </div>
+        <div id="servicesGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        <noscript>
+          <ul class="grid sm:grid-cols-2 gap-3 mt-4">
+            <li>Tratamento de feridas complexas (Estomaterapia)</li>
+            <li>Saúde integrativa e regenerativa</li>
+            <li>Ozonioterapia medicinal e estética</li>
+            <li>Laserterapia (Fotobiomodulação)</li>
+            <li>Assistência especializada em Home Care</li>
+            <li>Cuidador de pessoas 24h</li>
+            <li>Atendimento de urgência com remoção em ambulância</li>
+            <li>Cursos e treinamentos</li>
+          </ul>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ===================== 05 · DIFERENCIAIS ===================== -->
+    <section id="diferenciais" class="section bg-white">
+      <div class="container-vc">
+        <div class="section-head reveal">
+          <p class="eyebrow">Por que a Viana Care</p>
+          <h2 class="h2">Experiência, especialização e presença onde você precisa</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+        </div>
+        <ul class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5" role="list">
+          <li class="card card-hover p-6 reveal">
+            <span class="icon-bubble"><svg class="ico ico-lg" aria-hidden="true"><use href="#i-award"></use></svg></span>
+            <h3 class="mt-4 font-bold text-lg">+<span data-bind="business.yearsExperience">20</span> anos de experiência</h3>
+            <p class="mt-2 text-sm text-ink/75">Trajetória construída no cuidado de pacientes em Belém, com conhecimento da realidade local.</p>
+          </li>
+          <li class="card card-hover p-6 reveal">
+            <span class="icon-bubble"><svg class="ico ico-lg" aria-hidden="true"><use href="#i-wound"></use></svg></span>
+            <h3 class="mt-4 font-bold text-lg">Especialização em feridas complexas</h3>
+            <p class="mt-2 text-sm text-ink/75">Foco em feridas de difícil cicatrização, com avaliação criteriosa e acompanhamento contínuo.</p>
+          </li>
+          <li class="card card-hover p-6 reveal">
+            <span class="icon-bubble"><svg class="ico ico-lg" aria-hidden="true"><use href="#i-ambulance"></use></svg></span>
+            <h3 class="mt-4 font-bold text-lg">Belém, Ananindeua e urgência</h3>
+            <p class="mt-2 text-sm text-ink/75">Atendimento em todos os bairros de Belém e Ananindeua, com suporte de urgência e remoção em ambulância.</p>
+          </li>
+          <li class="card card-hover p-6 reveal">
+            <span class="icon-bubble"><svg class="ico ico-lg" aria-hidden="true"><use href="#i-users"></use></svg></span>
+            <h3 class="mt-4 font-bold text-lg">Equipe com supervisão técnica</h3>
+            <p class="mt-2 text-sm text-ink/75">Cuidadores e profissionais acompanhados por responsável técnico de enfermagem.</p>
+          </li>
+        </ul>
+
+        <!-- Faixa de CTA com o degradê da logo -->
+        <div class="bg-brand-gradient relative overflow-hidden rounded-[2rem] mt-14 px-6 py-10 sm:px-12 sm:py-12 reveal">
+          <svg class="pointer-events-none absolute -right-16 -bottom-20 w-80 h-80 opacity-15" aria-hidden="true"><use href="#vc-cross"></use></svg>
+          <div class="relative grid lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8">
+              <h2 class="text-white text-2xl sm:text-3xl font-bold text-balance">Precisa de cuidado especializado? Comece por uma avaliação.</h2>
+              <p class="mt-3 text-white text-lg">Atendemos em casa, no hospital ou na clínica, em Belém e Ananindeua.</p>
+            </div>
+            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+              <a href="#agendar" class="btn btn-white">Agendar avaliação</a>
+              <a class="btn btn-ghost-white" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener">Falar no WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 06 · NOSSO ESPAÇO ===================== -->
+    <section id="espaco" class="section">
+      <div class="container-vc grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-4 reveal">
+          <p class="eyebrow">Nosso espaço</p>
+          <h2 class="h2 mt-3">Um ambiente acolhedor na Marambaia</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <p class="lead mt-5">Além do atendimento em casa e no hospital, recebemos você na nossa clínica, com conforto e privacidade.</p>
+          <div class="card p-5 mt-6 flex gap-4">
+            <span class="icon-bubble blue shrink-0"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+            <div>
+              <p class="font-semibold text-navy">Endereço</p>
+              <address class="not-italic text-sm text-ink/80 mt-1" data-fmt="addressFull">Passagem José de Alencar, nº 536, Marambaia, Belém - PA, CEP 66620-620</address>
+              <a class="inline-flex items-center gap-1.5 mt-3 text-sm font-semibold text-brand hover:underline" data-link="directions" href="https://www.google.com/maps/dir/?api=1&amp;destination=Passagem%20Jos%C3%A9%20de%20Alencar%2C%20536%2C%20Marambaia%2C%20Bel%C3%A9m%20-%20PA%2C%2066620-620" target="_blank" rel="noopener">
+                <svg class="ico ico-sm" aria-hidden="true"><use href="#i-route"></use></svg> Como chegar
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- GALERIA: troque cada .ph-img por <img src="assets/espaco-1.jpg" alt="Descrição do ambiente" class="w-full h-full object-cover" loading="lazy">
+             Não use fotos de pacientes nem de feridas. -->
+        <div class="lg:col-span-8 grid grid-cols-2 gap-4 reveal">
+          <figure class="ph-img rounded-3xl aspect-[4/3] col-span-2 sm:col-span-1 sm:row-span-2 sm:aspect-auto">
+            <img src="assets/espaco-1.jpg" alt="Sala de atendimento da Viana Care com maca, cadeira e equipamentos" class="absolute inset-0 w-full h-full object-cover" loading="lazy" width="720" height="1280">
+            <figcaption class="absolute left-3 bottom-3 card px-3 py-1.5 text-xs font-semibold text-navy">Sala de atendimento</figcaption>
+          </figure>
+          <figure class="ph-img rounded-3xl aspect-[4/3]">
+            <img src="assets/espaco-2.jpg" alt="Equipamentos de ozonioterapia e laserterapia na clínica" class="absolute inset-0 w-full h-full object-cover" loading="lazy" width="1280" height="720">
+            <figcaption class="absolute left-3 bottom-3 card px-3 py-1.5 text-xs font-semibold text-navy">Equipamentos</figcaption>
+          </figure>
+          <figure class="ph-img rounded-3xl aspect-[4/3]">
+            <img src="assets/espaco-3.jpg" alt="Entrada da sala de terapias integrativas" class="absolute inset-0 w-full h-full object-cover object-[center_15%]" loading="lazy" width="720" height="1280">
+            <figcaption class="absolute left-3 bottom-3 card px-3 py-1.5 text-xs font-semibold text-navy">Terapias integrativas</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 07 · COMO FUNCIONA ===================== -->
+    <section id="como-funciona" class="section bg-white">
+      <div class="container-vc">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Como funciona</p>
+          <h2 class="h2">Do primeiro contato ao acompanhamento</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+        </div>
+        <ol class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 relative" role="list">
+          <li class="reveal relative">
+            <div class="flex items-center gap-3"><span class="step-num">1</span><span class="hidden lg:block flex-1 h-px bg-navy/15" aria-hidden="true"></span></div>
+            <h3 class="mt-4 font-bold text-lg">Agendamento</h3>
+            <p class="mt-2 text-sm text-ink/75">Solicite uma avaliação pelo formulário, pelo WhatsApp ou por telefone. Nossa equipe confirma o melhor dia e horário.</p>
+          </li>
+          <li class="reveal relative">
+            <div class="flex items-center gap-3"><span class="step-num">2</span><span class="hidden lg:block flex-1 h-px bg-navy/15" aria-hidden="true"></span></div>
+            <h3 class="mt-4 font-bold text-lg">Avaliação</h3>
+            <p class="mt-2 text-sm text-ink/75">Um profissional avalia o paciente em casa, no hospital ou na clínica e conversa com a família sobre as necessidades.</p>
+          </li>
+          <li class="reveal relative">
+            <div class="flex items-center gap-3"><span class="step-num">3</span><span class="hidden lg:block flex-1 h-px bg-navy/15" aria-hidden="true"></span></div>
+            <h3 class="mt-4 font-bold text-lg">Plano de cuidado individual</h3>
+            <p class="mt-2 text-sm text-ink/75">Com base na avaliação, definimos o plano de cuidado, os serviços indicados e a frequência dos atendimentos.</p>
+          </li>
+          <li class="reveal relative">
+            <div class="flex items-center gap-3"><span class="step-num">4</span></div>
+            <h3 class="mt-4 font-bold text-lg">Acompanhamento</h3>
+            <p class="mt-2 text-sm text-ink/75">Acompanhamos a evolução de perto, ajustamos o plano quando necessário e mantemos a família informada.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== 08 · DEPOIMENTOS =====================
+         IMPORTANTE: publique apenas depoimentos reais, com autorização por escrito de quem escreveu.
+         Não use fotos de pacientes, fotos de feridas nem "antes e depois".
+         DEPOIMENTOS EM VÍDEO — como preencher:
+           - Vídeos: assets/depoimentos/depoimento-1.mp4, -2, -3 (MP4/H.264 vertical, até ~10 MB cada).
+           - Capas (imagem antes do play): assets/depoimentos/capa-1.jpg, -2, -3 (atributo poster da tag <video>).
+           - Frase: linha <p class="vc-quote ...">. Nome/bairro: <figcaption>.
+           Se um arquivo de vídeo não existir, o card mostra um quadro "Vídeo a inserir".
+           Para ter mais ou menos depoimentos, copie ou apague um bloco <figure>...</figure> inteiro. -->
+    <section id="depoimentos" class="section">
+      <div class="container-vc">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Depoimentos</p>
+          <h2 class="h2">Quem já foi cuidado pela Viana Care</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
+            <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-1.mp4" poster="assets/depoimentos/capa-1.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-1.mp4</span></span></div></div>
+            <p class="vc-quote mt-4 text-ink/80 italic">“Sentindo dor após jogar futebol ou praticar esporte?”</p>
+            <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Rodrigo · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
+          </figure>
+          <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
+            <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-2.mp4" poster="assets/depoimentos/capa-2.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-2.mp4</span></span></div></div>
+            <p class="vc-quote mt-4 text-ink/80 italic">“Chegar com dor e sair com alívio 🤍”</p>
+            <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Crey · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
+          </figure>
+          <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
+            <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-3.mp4" poster="assets/depoimentos/capa-3.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-3.mp4</span></span></div></div>
+            <p class="vc-quote mt-4 text-ink/80 italic">“Não é só sobre aplicar uma técnica ou usar um equipamento de última geração. É sobre devolver a dignidade e a esperança de viver sem dor.”</p>
+            <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Helen · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 09 · FAQ ===================== -->
+    <section id="faq" class="section bg-white">
+      <div class="container-vc grid lg:grid-cols-12 gap-10">
+        <div class="lg:col-span-4 reveal">
+          <p class="eyebrow">Perguntas frequentes</p>
+          <h2 class="h2 mt-3">Tire suas dúvidas</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <p class="lead mt-5">Não encontrou o que procurava? Fale com a nossa equipe.</p>
+          <a class="btn btn-whatsapp mt-6" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener">
+            <svg class="ico ico-sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg> Falar no WhatsApp
+          </a>
+        </div>
+        <div class="lg:col-span-8 space-y-3 reveal">
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-1" aria-expanded="false" aria-controls="faq-1-panel">O que é estomaterapia?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-1-panel" role="region" aria-labelledby="faq-1" hidden>
+              <p>A estomaterapia é uma área da enfermagem dedicada ao cuidado de pessoas com feridas, estomias (como colostomias), fístulas e incontinências.</p>
+              <p>Na Viana Care, o foco é o tratamento de feridas complexas — aquelas que demoram a cicatrizar ou precisam de acompanhamento contínuo —, sempre a partir de uma avaliação individual.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-2" aria-expanded="false" aria-controls="faq-2-panel">O que são ozonioterapia e laserterapia (fotobiomodulação)? Para quem são indicadas?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-2-panel" role="region" aria-labelledby="faq-2" hidden>
+              <p>São terapias complementares. A ozonioterapia utiliza uma mistura de oxigênio e ozônio, com finalidades medicinais ou estéticas. A laserterapia (fotobiomodulação) utiliza luz de baixa intensidade e pode apoiar outros cuidados, como o processo de cicatrização.</p>
+              <p>Elas não substituem o tratamento médico e só são indicadas após avaliação profissional individual, que considera o histórico e as condições de saúde de cada pessoa.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-3" aria-expanded="false" aria-controls="faq-3-panel">Vocês atendem em casa e no hospital?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-3-panel" role="region" aria-labelledby="faq-3" hidden>
+              <p>Sim. Atendemos em domicílio (Home Care), em hospitais e também na nossa clínica, na Marambaia. Você escolhe o local no momento do agendamento e a equipe confirma os detalhes com você.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-4" aria-expanded="false" aria-controls="faq-4-panel">Quais regiões vocês atendem?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-4-panel" role="region" aria-labelledby="faq-4" hidden>
+              <p>Atendemos todos os bairros de Belém e de Ananindeua/PA. Se você estiver em outra cidade da região, fale com a equipe pelo WhatsApp para consultar a disponibilidade.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-5" aria-expanded="false" aria-controls="faq-5-panel">Como agendar? E como funciona o cuidador 24h?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-5-panel" role="region" aria-labelledby="faq-5" hidden>
+              <p>Para agendar, preencha o formulário desta página, chame no WhatsApp <a class="text-brand font-semibold underline" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener" data-bind="contacts.whatsappDisplay">(91) 98124-3709</a> ou ligue. O horário escolhido é uma solicitação: nossa equipe entra em contato para confirmar.</p>
+              <p>O serviço de cuidador 24h conta com equipe de cuidadores com supervisão técnica e suporte integral 24 horas por dia, no hospital ou no domicílio. A escala e a rotina de cuidados são definidas após a avaliação.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3><button type="button" class="faq-trigger" id="faq-6" aria-expanded="false" aria-controls="faq-6-panel">Quais são os valores e as formas de pagamento?<span class="faq-icon" aria-hidden="true"><svg class="ico ico-sm"><use href="#i-plus"></use></svg></span></button></h3>
+            <div class="faq-panel" id="faq-6-panel" role="region" aria-labelledby="faq-6" hidden>
+              <p>Os valores e as formas de pagamento são informados na avaliação, pois cada plano de cuidado é individual e depende do serviço, do local e da frequência dos atendimentos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 10 · AGENDAMENTO (envia para o Google Apps Script → Google Agenda) ===================== -->
+    <section id="agendar" class="section">
+      <div class="container-vc grid lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-4 reveal lg:sticky lg:top-36">
+          <p class="eyebrow">Agendamento</p>
+          <h2 class="h2 mt-3">Agende sua avaliação</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <p class="lead mt-5">Preencha os dados e escolha o melhor dia e horário. Leva cerca de 2 minutos.</p>
+          <ul class="mt-6 space-y-4" role="list">
+            <li class="flex gap-3">
+              <span class="icon-bubble w-10 h-10 shrink-0"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-clock"></use></svg></span>
+              <p class="text-sm text-ink/80"><strong class="text-navy">O horário é uma solicitação.</strong> Nossa equipe entra em contato pelo WhatsApp ou telefone para confirmar.</p>
+            </li>
+            <li class="flex gap-3">
+              <span class="icon-bubble w-10 h-10 shrink-0"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-calendar"></use></svg></span>
+              <p class="text-sm text-ink/80" id="workdaysHint">Agendamentos de segunda a sexta, das 08:00 às 18:00.</p>
+            </li>
+            <li class="flex gap-3">
+              <span class="icon-bubble w-10 h-10 shrink-0"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-lock"></use></svg></span>
+              <p class="text-sm text-ink/80">Seus dados são usados apenas para o atendimento. <button type="button" class="text-brand font-semibold underline" data-open-privacy>Política de Privacidade</button></p>
+            </li>
+          </ul>
+          <div class="mt-6 rounded-2xl border border-navy/15 bg-white p-4 flex gap-3">
+            <svg class="ico text-navy shrink-0" aria-hidden="true"><use href="#i-alert"></use></svg>
+            <p class="text-sm text-ink/85"><strong class="text-navy">Urgência?</strong> Não use o formulário. Ligue <a class="font-semibold text-brand underline" data-link="tel-main" href="tel:+5591981243709" data-bind="contacts.phoneMainDisplay">(91) 98124-3709</a>. Em emergência, ligue <a class="font-semibold text-brand underline" href="tel:192">192 (SAMU)</a>.</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-8 reveal">
+          <form id="bookingForm" class="card p-6 sm:p-8" novalidate aria-describedby="formIntro">
+            <p id="formIntro" class="text-sm text-ink/70 mb-6">Campos marcados com <span class="text-[color:var(--vc-danger)] font-semibold">*</span> são obrigatórios.</p>
+
+            <!-- Anti-spam (não remover): campo invisível para robôs -->
+            <div class="hp" aria-hidden="true">
+              <label for="f-website">Não preencha este campo</label>
+              <input type="text" id="f-website" name="website" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="sm:col-span-2">
+                <label class="label" for="f-nome">Nome completo <span class="req" aria-hidden="true">*</span></label>
+                <input class="field" id="f-nome" name="nome" type="text" autocomplete="name" required maxlength="120" aria-describedby="err-nome">
+                <p class="error-msg" id="err-nome" hidden></p>
+              </div>
+
+              <div>
+                <label class="label" for="f-whatsapp">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+                <input class="field" id="f-whatsapp" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(91) 90000-0000" required maxlength="16" aria-describedby="err-whatsapp">
+                <p class="error-msg" id="err-whatsapp" hidden></p>
+              </div>
+
+              <div>
+                <label class="label" for="f-email">E-mail <span class="opt">(opcional)</span></label>
+                <input class="field" id="f-email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="hint-email err-email">
+                <p class="hint" id="hint-email">Para receber a confirmação da solicitação.</p>
+                <p class="error-msg" id="err-email" hidden></p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="label" for="f-servico">Serviço <span class="req" aria-hidden="true">*</span></label>
+                <select class="field" id="f-servico" name="servico" required aria-describedby="err-servico">
+                  <option value="">Selecione o serviço</option>
+                </select>
+                <p class="error-msg" id="err-servico" hidden></p>
+              </div>
+
+              <fieldset class="sm:col-span-2">
+                <legend class="label">Tipo de atendimento <span class="req" aria-hidden="true">*</span></legend>
+                <div class="radio-group" id="careTypes" role="radiogroup" aria-describedby="err-tipo"></div>
+                <p class="error-msg" id="err-tipo" hidden></p>
+              </fieldset>
+
+              <div>
+                <label class="label" for="f-cidade">Cidade <span class="req" aria-hidden="true">*</span></label>
+                <select class="field" id="f-cidade" name="cidade" required aria-describedby="err-cidade">
+                  <option value="">Selecione a cidade</option>
+                </select>
+                <p class="error-msg" id="err-cidade" hidden></p>
+              </div>
+
+              <div>
+                <label class="label" for="f-bairro">Bairro <span class="req" aria-hidden="true">*</span></label>
+                <input class="field" id="f-bairro" name="bairro" type="text" autocomplete="address-level3" required maxlength="80" aria-describedby="err-bairro">
+                <p class="error-msg" id="err-bairro" hidden></p>
+              </div>
+
+              <div class="sm:col-span-2" id="addressWrap">
+                <label class="label" for="f-endereco">Endereço do atendimento <span class="req" aria-hidden="true" id="enderecoReq">*</span></label>
+                <input class="field" id="f-endereco" name="endereco" type="text" autocomplete="street-address" maxlength="250" aria-describedby="hint-endereco err-endereco">
+                <p class="hint" id="hint-endereco">Rua, número, complemento e ponto de referência.</p>
+                <p class="error-msg" id="err-endereco" hidden></p>
+              </div>
+              <div class="sm:col-span-2 rounded-2xl bg-mist p-4 text-sm text-ink/85 flex gap-3" id="clinicInfo" hidden>
+                <svg class="ico ico-sm text-leafdark shrink-0" aria-hidden="true"><use href="#i-pin"></use></svg>
+                <p>Atendimento na clínica: <strong class="text-navy" data-fmt="addressFull">Passagem José de Alencar, nº 536, Marambaia, Belém - PA, CEP 66620-620</strong></p>
+              </div>
+
+              <div>
+                <label class="label" for="f-data">Data desejada <span class="req" aria-hidden="true">*</span></label>
+                <input class="field" id="f-data" name="data" type="date" required aria-describedby="err-data">
+                <p class="error-msg" id="err-data" hidden></p>
+              </div>
+
+              <div>
+                <label class="label" for="f-horario">Horário desejado <span class="req" aria-hidden="true">*</span></label>
+                <select class="field" id="f-horario" name="horario" required disabled aria-describedby="err-horario">
+                  <option value="">Escolha uma data primeiro</option>
+                </select>
+                <p class="error-msg" id="err-horario" hidden></p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="label" for="f-obs">Observações <span class="opt">(opcional)</span></label>
+                <textarea class="field min-h-28" id="f-obs" name="observacoes" rows="4" maxlength="1000" aria-describedby="hint-obs"></textarea>
+                <p class="hint" id="hint-obs">Ex.: melhor horário para contato, se o paciente é acamado, acesso ao local. Não é preciso descrever detalhes clínicos: isso será conversado na avaliação.</p>
+              </div>
+
+              <div class="sm:col-span-2">
+                <label class="check" for="f-consent">
+                  <input type="checkbox" id="f-consent" name="consentimento" required aria-describedby="err-consentimento">
+                  <span>Li a <button type="button" class="text-brand font-semibold underline" data-open-privacy>Política de Privacidade</button> e autorizo o uso dos meus dados, inclusive as informações de saúde que eu fornecer, para contato e agendamento do atendimento. <span class="req text-[color:var(--vc-danger)]" aria-hidden="true">*</span></span>
+                </label>
+                <p class="error-msg" id="err-consentimento" hidden></p>
+              </div>
+            </div>
+
+            <div class="mt-6 rounded-2xl bg-brand/5 border border-brand/15 p-4 text-sm text-navy flex gap-3">
+              <svg class="ico ico-sm text-brand shrink-0" aria-hidden="true"><use href="#i-clock"></use></svg>
+              <p>O dia e o horário escolhidos são uma <strong>solicitação</strong>. O agendamento é confirmado pela equipe da Viana Care.</p>
+            </div>
+
+            <div class="mt-6 flex flex-col sm:flex-row gap-3 sm:items-center">
+              <button type="submit" class="btn btn-primary sm:min-w-56" id="submitBtn">
+                <span class="spinner" hidden aria-hidden="true"></span>
+                <span class="btn-text">Solicitar agendamento</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="formWhatsBtn">
+                <svg class="ico ico-sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+                Prefiro enviar pelo WhatsApp
+              </button>
+            </div>
+
+            <div id="formResult" class="result mt-6" role="status" aria-live="polite" tabindex="-1" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 11 · CONTATO ===================== -->
+    <section id="contato" class="section bg-white">
+      <div class="container-vc">
+        <div class="section-head center reveal">
+          <p class="eyebrow">Contato</p>
+          <h2 class="h2">Fale com a Viana Care</h2>
+          <span class="divider-gradient" aria-hidden="true"></span>
+          <p class="lead">Atendemos todos os bairros de Belém e Ananindeua/PA.</p>
+        </div>
+        <div class="grid lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-5 grid gap-4 reveal">
+            <a class="card card-hover p-5 flex items-center gap-4 no-underline" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener">
+              <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg></span>
+              <span><span class="block text-sm text-ink/70">WhatsApp principal</span><span class="block font-semibold text-navy" data-bind="contacts.whatsappDisplay">(91) 98124-3709</span></span>
+            </a>
+            <div class="card p-5 flex items-center gap-4">
+              <span class="icon-bubble blue"><svg class="ico" aria-hidden="true"><use href="#i-phone"></use></svg></span>
+              <span>
+                <span class="block text-sm text-ink/70">Telefones</span>
+                <a class="block font-semibold text-navy hover:text-brand" data-link="tel-main" href="tel:+5591981243709" data-bind="contacts.phoneMainDisplay">(91) 98124-3709</a>
+                <a class="block font-semibold text-navy hover:text-brand" data-link="tel-extra" href="tel:+5591981903713" data-bind="contacts.phoneExtraDisplay">(91) 98190-3713</a>
+              </span>
+            </div>
+            <a class="card card-hover p-5 flex items-center gap-4" data-link="mailto" href="mailto:vianacare77@gmail.com">
+              <span class="icon-bubble blue"><svg class="ico" aria-hidden="true"><use href="#i-mail"></use></svg></span>
+              <span><span class="block text-sm text-ink/70">E-mail</span><span class="block font-semibold text-navy break-all" data-bind="contacts.email">vianacare77@gmail.com</span></span>
+            </a>
+            <div class="card p-5 flex items-center gap-4">
+              <span class="icon-bubble"><svg class="ico" aria-hidden="true"><use href="#i-pin"></use></svg></span>
+              <span><span class="block text-sm text-ink/70">Endereço</span><address class="not-italic font-semibold text-navy" data-fmt="addressFull">Passagem José de Alencar, nº 536, Marambaia, Belém - PA, CEP 66620-620</address></span>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a class="btn btn-outline flex-1" data-link="instagram" href="https://www.instagram.com/vianacare.belem" target="_blank" rel="noopener">
+                <svg class="ico ico-sm" aria-hidden="true"><use href="#i-instagram"></use></svg> Instagram
+              </a>
+              <a class="btn btn-outline flex-1" data-link="facebook" href="https://www.facebook.com/share/1E5SbUYaqA/?mibextid=wwXIfr" target="_blank" rel="noopener">
+                <svg class="ico ico-sm" aria-hidden="true"><use href="#i-facebook"></use></svg> Facebook
+              </a>
+            </div>
+          </div>
+          <div class="lg:col-span-7 reveal">
+            <div class="card overflow-hidden h-full min-h-[22rem]">
+              <iframe id="mapFrame" class="w-full h-full min-h-[22rem] border-0" title="Mapa com a localização da Viana Care na Marambaia, Belém" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen
+                src="https://www.google.com/maps?q=Passagem%20Jos%C3%A9%20de%20Alencar%2C%20536%2C%20Marambaia%2C%20Bel%C3%A9m%20-%20PA%2C%2066620-620&amp;output=embed"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== 12 · RODAPÉ ===================== -->
+  <footer class="bg-navy text-[#D6E2EF]">
+    <div class="h-1 w-full" style="background: linear-gradient(90deg, var(--vc-green), var(--vc-teal), var(--vc-blue));" aria-hidden="true"></div>
+    <div class="container-vc py-14 grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
+        <a href="#inicio" class="logo bg-white rounded-2xl px-4 py-3" aria-label="Viana Care — voltar ao início">
+          <img src="assets/logo.png" alt="Viana Care — Excelência em Saúde e Serviços" class="h-12 w-auto" width="226" height="48" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+          <span class="logo-fallback" hidden>
+            <svg class="w-11 h-11" aria-hidden="true"><use href="#vc-cross"></use></svg>
+            <span class="logo-word">
+              <span class="logo-name"><b>VIANA</b><span>care</span></span>
+              <span class="slogan">Excelência em Saúde e Serviços</span>
+            </span>
+          </span>
+        </a>
+        <p class="mt-4 uppercase tracking-[0.22em] text-xs font-semibold text-white" data-bind="business.slogan">Excelência em Saúde e Serviços</p>
+        <p class="mt-3 text-sm">Estomaterapia, terapias complementares, Home Care, cuidadores 24h e suporte de urgência em Belém e Ananindeua.</p>
+        <div class="mt-5 flex gap-3 text-white">
+          <a class="social-btn hover:bg-white hover:text-navy" data-link="instagram" href="https://www.instagram.com/vianacare.belem" target="_blank" rel="noopener" aria-label="Instagram da Viana Care (abre em nova aba)"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+          <a class="social-btn hover:bg-white hover:text-navy" data-link="facebook" href="https://www.facebook.com/share/1E5SbUYaqA/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook da Viana Care (abre em nova aba)"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+          <a class="social-btn hover:bg-white hover:text-navy" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener" aria-label="WhatsApp da Viana Care (abre em nova aba)"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-3">
+        <h2 class="text-white text-base font-bold">Contato</h2>
+        <ul class="mt-4 space-y-2 text-sm" role="list">
+          <li><a class="footer-link" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener">WhatsApp: <span data-bind="contacts.whatsappDisplay">(91) 98124-3709</span></a></li>
+          <li><a class="footer-link" data-link="tel-extra" href="tel:+5591981903713">Telefone: <span data-bind="contacts.phoneExtraDisplay">(91) 98190-3713</span></a></li>
+          <li><a class="footer-link break-all" data-link="mailto" href="mailto:vianacare77@gmail.com" data-bind="contacts.email">vianacare77@gmail.com</a></li>
+          <li><address class="not-italic" data-fmt="addressFull">Passagem José de Alencar, nº 536, Marambaia, Belém - PA, CEP 66620-620</address></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-2">
+        <h2 class="text-white text-base font-bold">Navegação</h2>
+        <ul class="mt-4 space-y-2 text-sm" role="list">
+          <li><a class="footer-link" href="#sobre">Sobre</a></li>
+          <li><a class="footer-link" href="#servicos">Serviços</a></li>
+          <li><a class="footer-link" href="#como-funciona">Como funciona</a></li>
+          <li><a class="footer-link" href="#faq">FAQ</a></li>
+          <li><a class="footer-link" href="#agendar">Agendar avaliação</a></li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-3 text-sm space-y-3">
+        <h2 class="text-white text-base font-bold">Informações legais</h2>
+        <p>Responsável técnico: <span data-fmt="responsibleLine">Patrick do Nascimento Viana, Enfermeiro, COREN-PA 000.386.868</span></p>
+        <p>CNPJ: <span data-bind="business.cnpj">25.370.192/0001-59</span></p>
+        <p><button type="button" class="footer-link underline" data-open-privacy>Política de Privacidade</button></p>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="container-vc py-5 text-xs flex flex-col sm:flex-row gap-2 justify-between">
+        <p>© <span id="year">2026</span> Viana Care. Todos os direitos reservados.</p>
+        <p>As informações deste site não substituem a avaliação de um profissional de saúde.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== BOTÃO FLUTUANTE · WHATSAPP (direita) ===================== -->
+  <a class="float-btn float-wa" data-link="whatsapp" href="https://wa.me/5591981243709" target="_blank" rel="noopener" aria-label="Falar no WhatsApp (abre em nova aba)">
+    <svg class="ico" aria-hidden="true"><use href="#i-whatsapp"></use></svg>
+    <span class="float-label">WhatsApp</span>
+  </a>
+
+  <!-- ===================== CHATBOT (esquerda) ===================== -->
+  <button type="button" id="chatToggle" class="float-btn float-chat" aria-expanded="false" aria-controls="chatPanel">
+    <svg class="ico" aria-hidden="true"><use href="#i-chat"></use></svg>
+    <span class="float-label">Assistente virtual</span>
+    <span class="sr-only">Abrir assistente virtual</span>
+  </button>
+
+  <div id="chatPanel" class="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chatTitle" hidden>
+    <div class="chat-head">
+      <span class="chat-avatar"><svg class="w-7 h-7" aria-hidden="true"><use href="#vc-cross"></use></svg></span>
+      <div>
+        <h2 id="chatTitle" class="font-bold">Assistente virtual</h2>
+        <p class="text-xs text-white/85">Viana Care · respostas automáticas</p>
+      </div>
+      <button type="button" id="chatClose" class="chat-close" aria-label="Fechar assistente virtual">
+        <svg class="ico ico-sm" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+    </div>
+    <p class="chat-disclaimer" id="chatDisclaimer">Assistente virtual: não faz diagnósticos nem orientações clínicas.</p>
+    <div class="chat-body" id="chatBody">
+      <ul class="chat-log" id="chatLog" role="log" aria-live="polite" aria-relevant="additions" aria-label="Mensagens do assistente"></ul>
+    </div>
+    <div class="chat-quick" id="chatQuick" role="group" aria-label="Opções rápidas"></div>
+    <form class="chat-form" id="chatForm" autocomplete="off">
+      <label for="chatInput" class="sr-only">Digite sua pergunta</label>
+      <input id="chatInput" type="text" maxlength="200" placeholder="Digite sua dúvida…">
+      <button type="submit" class="chat-send" aria-label="Enviar mensagem"><svg class="ico ico-sm" aria-hidden="true"><use href="#i-send"></use></svg></button>
+    </form>
+  </div>
+
+  <!-- ===================== AVISO DE PRIVACIDADE (LGPD) ===================== -->
+  <div id="lgpdNotice" class="notice" role="region" aria-label="Aviso de privacidade" hidden>
+    <div class="container-vc py-3 flex flex-col sm:flex-row sm:items-center gap-3">
+      <p class="text-sm text-ink/85 flex-1">
+        <strong class="text-navy">Privacidade:</strong> usamos apenas os dados que você nos envia para contato e agendamento, conforme a LGPD. Este site não usa cookies de publicidade.
+        <button type="button" class="text-brand font-semibold underline" data-open-privacy>Saiba mais</button>
+      </p>
+      <button type="button" id="noticeOk" class="btn btn-primary btn-sm">Entendi</button>
+    </div>
+  </div>
+
+  <!-- ===================== POLÍTICA DE PRIVACIDADE (modal) =====================
+       Texto-base. Recomenda-se revisão por assessoria jurídica antes da publicação. -->
+  <dialog id="privacyDialog" class="modal" aria-labelledby="privacyTitle">
+    <div class="sticky top-0 bg-white border-b border-navy/10 px-6 py-4 flex items-center justify-between gap-4">
+      <h2 id="privacyTitle" class="text-lg font-bold">Política de Privacidade</h2>
+      <button type="button" id="privacyClose" class="inline-grid place-items-center w-10 h-10 rounded-full bg-mist text-navy" aria-label="Fechar política de privacidade">
+        <svg class="ico ico-sm" aria-hidden="true"><use href="#i-x"></use></svg>
+      </button>
+    </div>
+    <div class="modal-body px-6 pb-8 pt-2">
+      <p class="mt-3">Esta política explica como a <strong>Viana Care</strong> (CNPJ <span data-bind="business.cnpj">25.370.192/0001-59</span>), com sede na <span data-fmt="addressFull">Passagem José de Alencar, nº 536, Marambaia, Belém - PA, CEP 66620-620</span>, trata os dados pessoais recebidos por este site, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+
+      <h3>1. Quais dados coletamos</h3>
+      <ul>
+        <li>No formulário de agendamento: nome, WhatsApp, e-mail (opcional), serviço de interesse, tipo e local do atendimento (bairro, cidade e endereço), data e horário desejados e observações que você escrever.</li>
+        <li>Pelo WhatsApp, telefone ou e-mail: as informações que você decidir nos enviar.</li>
+        <li>O assistente virtual funciona apenas no seu navegador e não armazena as mensagens digitadas.</li>
+      </ul>
+
+      <h3>2. Para que usamos</h3>
+      <ul>
+        <li>Entrar em contato, confirmar e organizar o agendamento da avaliação.</li>
+        <li>Prestar o atendimento solicitado e cumprir obrigações legais e regulatórias.</li>
+      </ul>
+      <p>Não vendemos nem cedemos seus dados para fins de publicidade.</p>
+
+      <h3>3. Base legal</h3>
+      <p>Tratamos seus dados com base no seu consentimento (art. 7º, I, da LGPD). Informações relacionadas à saúde são dados sensíveis e são tratadas com seu consentimento específico (art. 11, I) e, quando aplicável, para a tutela da saúde em procedimento realizado por profissionais de saúde (art. 11, II, "f").</p>
+
+      <h3>4. Com quem compartilhamos</h3>
+      <p>Os pedidos de agendamento são registrados no Google Agenda e no e-mail da Viana Care (serviços do Google). Se você optar pelo WhatsApp, a conversa ocorre nessa plataforma. O mapa da página é fornecido pelo Google Maps e as fontes e estilos são carregados de um serviço de distribuição de conteúdo (jsDelivr), que podem registrar dados técnicos de acesso, como o endereço IP.</p>
+
+      <h3>5. Por quanto tempo guardamos</h3>
+      <p>Pelo tempo necessário para o atendimento e para o cumprimento de obrigações legais. Pedidos que não resultarem em atendimento podem ser excluídos a qualquer momento, mediante solicitação.</p>
+
+      <h3>6. Seus direitos</h3>
+      <p>Você pode pedir a confirmação do tratamento, o acesso, a correção, a anonimização, a portabilidade ou a eliminação dos seus dados e revogar o consentimento a qualquer momento (art. 18 da LGPD), pelo e-mail <a class="text-brand underline" data-link="mailto" href="mailto:vianacare77@gmail.com" data-bind="contacts.email">vianacare77@gmail.com</a>.</p>
+
+      <h3>7. Cookies e armazenamento</h3>
+      <p>Este site não usa cookies próprios de publicidade ou rastreamento. Guardamos no seu navegador apenas a informação de que você já viu este aviso.</p>
+
+      <h3>8. Segurança</h3>
+      <p>Adotamos medidas razoáveis para proteger seus dados. Evite enviar pelo formulário informações clínicas detalhadas: elas serão tratadas na avaliação.</p>
+
+      <p class="mt-6 text-xs text-ink/60">Última atualização: dezembro de 2026.</p>
+    </div>
+  </dialog>
+
+  <!-- ======================================================================
+       SCRIPT PRINCIPAL
+       Tudo o que é editável fica no objeto CONFIG logo abaixo.
+       ====================================================================== -->
+  <script>
+  /* ==========================================================================
+     CONFIG — EDITE AQUI
+     ========================================================================== */
+  const CONFIG = {
+    /* URL do Google Apps Script (Implantar > App da Web). Termina com /exec.
+       Enquanto estiver com o texto abaixo, o formulário oferece o envio pelo WhatsApp. */
+    APPS_SCRIPT_URL: 'COLE_AQUI_A_URL_DO_APPS_SCRIPT',
+
+    business: {
+      name: 'Viana Care',
+      slogan: 'Excelência em Saúde e Serviços',
+      responsible: 'Patrick do Nascimento Viana',
+      responsibleRole: 'Enfermeiro',
+      coren: 'COREN-PA 000.386.868',
+      cnpj: '25.370.192/0001-59',
+      yearsExperience: '20',
+    },
+
+    contacts: {
+      whatsappNumber: '5591981243709',          // só números, com 55 + DDD
+      whatsappDisplay: '(91) 98124-3709',
+      phoneMain: '+5591981243709',              // usado no link tel: e na urgência
+      phoneMainDisplay: '(91) 98124-3709',
+      phoneExtra: '+5591981903713',
+      phoneExtraDisplay: '(91) 98190-3713',
+      email: 'vianacare77@gmail.com',
+    },
+
+    address: {
+      street: 'Passagem José de Alencar, nº 536',
+      district: 'Marambaia',
+      city: 'Belém',
+      state: 'PA',
+      zip: '66620-620',
+      mapsQuery: 'Passagem José de Alencar, 536, Marambaia, Belém - PA, 66620-620', // usado no mapa e no "Como chegar"
+    },
+
+    social: {
+      instagram: 'https://www.instagram.com/vianacare.belem',
+      facebook: 'https://www.facebook.com/share/1E5SbUYaqA/?mibextid=wwXIfr',
+    },
+
+    /* Cores da marca (aplicadas no site inteiro). greenText = verde escurecido para textos (contraste AA). */
+    colors: {
+      navy: '#223558',
+      blue: '#2058A0',
+      blueDark: '#1A4A88',
+      green: '#409860',
+      greenText: '#2E7A4B',
+      teal: '#308078',
+      bg: '#F4F6F5',
+      card: '#FFFFFF',
+      text: '#1F2937',
+    },
+
+    /* Agenda — mantenha igual ao CONFIG do apps-script.gs */
+    schedule: {
+      timezone: 'America/Belem',
+      workDays: [1, 2, 3, 4, 5],   // 0=domingo, 1=segunda ... 6=sábado. Ex.: incluir sábado → [1,2,3,4,5,6]
+      startHour: 8,                // primeiro horário: 08:00
+      endHour: 18,                 // último horário termina às 18:00
+      slotMinutes: 60,             // duração de cada horário
+      minAdvanceHours: 2,          // antecedência mínima para horários no mesmo dia
+      maxDaysAhead: 60,            // até quantos dias à frente pode agendar
+      careTypes: [
+        { value: 'Domicílio', needsAddress: true, hint: 'Rua, número, complemento e ponto de referência.' },
+        { value: 'Hospital', needsAddress: true, hint: 'Nome do hospital, endereço, setor e leito (se souber).' },
+        { value: 'Na clínica', needsAddress: false },
+      ],
+      cities: ['Belém', 'Ananindeua'],
+    },
+
+    whatsappMessages: {
+      default: 'Olá, Viana Care! Vim pelo site e gostaria de mais informações.',
+      team: 'Olá, Viana Care! Vim pelo assistente do site e gostaria de falar com a equipe.',
+      courses: 'Olá, Viana Care! Vim pelo site e gostaria de saber mais sobre os cursos e treinamentos.',
+    },
+
+    /* SERVIÇOS — action: 'schedule' (abre o agendamento), 'call' (ligar agora) ou 'whatsapp' (abre WhatsApp).
+       icon: wound, leaf, ozone, laser, home, hands, ambulance, course (ver sprite SVG no HTML). */
+    SERVICES: [
+      {
+        id: 'feridas',
+        title: 'Tratamento de feridas complexas',
+        tag: 'Estomaterapia',
+        icon: 'wound',
+        description: 'Cuidado especializado para feridas que precisam de atenção contínua, com avaliação de enfermagem, plano de cuidado individual e acompanhamento da cicatrização.',
+        action: 'schedule',
+      },
+      {
+        id: 'integrativa',
+        title: 'Saúde integrativa e regenerativa',
+        tag: 'Terapias complementares',
+        icon: 'leaf',
+        description: 'Abordagens complementares que consideram a pessoa como um todo, integradas ao cuidado que você já recebe.',
+        note: 'Indicação após avaliação individual',
+        action: 'schedule',
+      },
+      {
+        id: 'ozonio',
+        title: 'Ozonioterapia medicinal e estética',
+        tag: 'Terapia complementar',
+        icon: 'ozone',
+        description: 'Terapia complementar com aplicação de ozônio, com finalidades medicinais e estéticas.',
+        note: 'Indicação após avaliação individual',
+        action: 'schedule',
+      },
+      {
+        id: 'laser',
+        title: 'Laserterapia',
+        tag: 'Fotobiomodulação',
+        icon: 'laser',
+        description: 'Uso de luz de baixa intensidade como terapia complementar, inclusive no apoio ao processo de cicatrização.',
+        note: 'Indicação após avaliação individual',
+        action: 'schedule',
+      },
+      {
+        id: 'homecare',
+        title: 'Assistência especializada em Home Care',
+        tag: 'Atendimento em casa',
+        icon: 'home',
+        description: 'Assistência de enfermagem no conforto da sua casa, com orientação à família e acompanhamento do plano de cuidado.',
+        action: 'schedule',
+      },
+      {
+        id: 'cuidador',
+        title: 'Cuidador de pessoas 24h',
+        tag: 'Hospital ou domicílio',
+        icon: 'hands',
+        description: 'Equipe de cuidadores com supervisão técnica e suporte integral 24 horas por dia, no hospital ou no domicílio.',
+        action: 'schedule',
+      },
+      {
+        id: 'urgencia',
+        title: 'Atendimento de urgência',
+        tag: 'Remoção em ambulância',
+        icon: 'ambulance',
+        description: 'Suporte de urgência com remoção em ambulância, transporte seguro e assistência técnica.',
+        action: 'call',
+      },
+      {
+        id: 'cursos',
+        title: 'Cursos e treinamentos',
+        tag: 'Para profissionais de saúde',
+        icon: 'course',
+        description: 'Cursos e treinamentos para profissionais e estudantes da área da saúde. Fale com a equipe para conhecer conteúdos e datas.',
+        action: 'whatsapp',
+        whatsappText: 'Olá, Viana Care! Vim pelo site e gostaria de saber mais sobre os cursos e treinamentos.',
+      },
+    ],
+
+    /* CHATBOT — respostas curtas e editáveis. Nunca incluir diagnóstico, orientação clínica, doses ou preços. */
+    CHATBOT: {
+      greeting: 'Olá! Sou o assistente virtual da Viana Care. Posso ajudar você a conhecer nossos serviços e a agendar uma avaliação. Escolha uma opção abaixo ou digite sua dúvida.',
+      menu: [
+        { id: 'servicos', label: 'Conhecer serviços' },
+        { id: 'como', label: 'Como funciona o atendimento' },
+        { id: 'cuidador', label: 'Cuidador 24h' },
+        { id: 'areas', label: 'Áreas atendidas' },
+        { id: 'agendar', label: 'Agendar avaliação' },
+        { id: 'urgencia', label: 'Urgência' },
+        { id: 'whatsapp', label: 'Falar com a equipe no WhatsApp' },
+      ],
+      answers: {
+        servicos: 'Estes são os nossos serviços:',
+        servicosFooter: 'Ozonioterapia, laserterapia e saúde integrativa são indicadas somente após avaliação profissional individual.',
+        como: 'Funciona em 4 passos: 1) você solicita a avaliação; 2) um profissional avalia o paciente em casa, no hospital ou na clínica; 3) definimos um plano de cuidado individual; 4) acompanhamos a evolução e mantemos a família informada.',
+        cuidador: 'O serviço de cuidador 24h conta com equipe com supervisão técnica e suporte integral 24 horas por dia, no hospital ou no domicílio. A escala e a rotina são definidas após a avaliação.',
+        areas: 'Atendemos todos os bairros de Belém e de Ananindeua/PA, em casa, no hospital ou na nossa clínica, na Marambaia.',
+        agendar: 'Vou levar você ao formulário de agendamento. O horário escolhido é uma solicitação e será confirmado pela nossa equipe.',
+        urgencia: 'Para suporte de urgência da Viana Care, com remoção em ambulância, ligue agora:',
+        whatsapp: 'Fale direto com a nossa equipe pelo WhatsApp:',
+        precos: 'Os valores e as formas de pagamento são informados na avaliação, porque cada plano de cuidado é individual.',
+        clinico: 'Não consigo dar diagnósticos, orientações clínicas, indicar medicamentos ou doses. Para isso, é importante uma avaliação profissional. Posso ajudar você a agendar?',
+        cursos: 'Oferecemos cursos e treinamentos para profissionais e estudantes da área da saúde. Fale com a equipe para conhecer conteúdos e datas.',
+        contato: 'Você pode falar com a gente pelo WhatsApp (91) 98124-3709, pelo telefone (91) 98190-3713 ou pelo e-mail vianacare77@gmail.com.',
+        endereco: 'Nossa clínica fica na Passagem José de Alencar, nº 536, Marambaia, Belém - PA.',
+        saudacao: 'Olá! Como posso ajudar? Escolha uma opção abaixo ou digite sua dúvida.',
+        agradecimento: 'Por nada! Se precisar, estou por aqui.',
+        fallback: 'Desculpe, não entendi. Você pode escolher uma opção abaixo ou falar direto com a equipe pelo WhatsApp.',
+      },
+      /* Palavras de urgência (sem acento, minúsculas) → mostram o aviso de emergência */
+      urgencyKeywords: ['sangramento', 'sangrando', 'sangra', 'hemorragia', 'falta de ar', 'sem ar', 'nao consegue respirar', 'nao consigo respirar', 'dor forte', 'muita dor', 'dor no peito', 'desmaio', 'desmaiou', 'desmaiando', 'inconsciente', 'emergencia', 'convulsao', 'convulsionando', 'infarto', 'avc'],
+      urgentNotice: 'Em emergência, ligue 192 (SAMU) ou procure o pronto-socorro mais próximo. Para suporte de urgência da Viana Care, ligue (91) 98124-3709.',
+      /* Busca por palavra-chave no texto livre (sem acento, minúsculas) */
+      keywords: {
+        clinico: ['dose', 'dosagem', 'remedio', 'medicamento', 'medicacao', 'pomada', 'antibiotico', 'posso usar', 'devo usar', 'o que passar', 'qual curativo', 'diagnostico', 'e grave', 'infeccionada', 'infeccionado', 'infeccao', 'pus', 'tomar'],
+        precos: ['preco', 'precos', 'valor', 'valores', 'quanto custa', 'custa', 'pagamento', 'pagar', 'plano de saude', 'convenio', 'pix', 'cartao', 'orcamento'],
+        urgencia: ['urgencia', 'urgente', 'ambulancia', 'remocao'],
+        cuidador: ['cuidador', 'cuidadora', 'cuidadores', '24h', '24 horas', 'acamado', 'acamada', 'idoso', 'idosa', 'acompanhante'],
+        areas: ['bairro', 'bairros', 'regiao', 'regioes', 'atende onde', 'ananindeua', 'belem', 'cidade', 'area', 'areas'],
+        agendar: ['agendar', 'agendamento', 'marcar', 'consulta', 'avaliacao', 'horario', 'agenda'],
+        como: ['como funciona', 'funciona', 'atendimento', 'passo', 'etapas', 'em casa', 'domicilio', 'hospital'],
+        cursos: ['curso', 'cursos', 'treinamento', 'treinamentos', 'capacitacao', 'aula'],
+        contato: ['telefone', 'contato', 'email', 'e-mail', 'ligar', 'numero', 'whatsapp', 'zap'],
+        endereco: ['endereco', 'onde fica', 'localizacao', 'clinica', 'marambaia', 'mapa'],
+        servicos: ['servico', 'servicos', 'tratamento', 'tratamentos', 'ferida', 'feridas', 'estomaterapia', 'ozonio', 'ozonioterapia', 'laser', 'laserterapia', 'fotobiomodulacao', 'integrativa', 'regenerativa', 'home care', 'homecare', 'curativo', 'cicatrizacao'],
+        saudacao: ['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'opa', 'e ai'],
+        agradecimento: ['obrigado', 'obrigada', 'valeu', 'agradeco'],
+      },
+    },
+  };
+
+  /* Atalhos pedidos no briefing */
+  const APPS_SCRIPT_URL = CONFIG.APPS_SCRIPT_URL;
+  const SERVICES = CONFIG.SERVICES;
+
+  /* ==========================================================================
+     UTILITÁRIOS
+     ========================================================================== */
+  const $ = (sel, el = document) => el.querySelector(sel);
+  const $$ = (sel, el = document) => Array.from(el.querySelectorAll(sel));
+  const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const getPath = (obj, path) => path.split('.').reduce((o, k) => (o == null ? undefined : o[k]), obj);
+  const escapeHTML = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const normalize = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
+  const pad2 = (n) => String(n).padStart(2, '0');
+  const icon = (name, cls = 'ico') => `<svg class="${cls}" aria-hidden="true" focusable="false"><use href="#i-${name}"></use></svg>`;
+  const scrollBehavior = () => (reducedMotion() ? 'auto' : 'smooth');
+
+  function waLink(text) {
+    const msg = text ?? CONFIG.whatsappMessages.default;
+    return `https://wa.me/${CONFIG.contacts.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+  }
+  const telLink = (n) => 'tel:' + String(n).replace(/[^\d+]/g, '');
+  const mapsQuery = () => encodeURIComponent(CONFIG.address.mapsQuery);
+
+  const LINKS = {
+    whatsapp: () => waLink(),
+    'tel-main': () => telLink(CONFIG.contacts.phoneMain),
+    'tel-extra': () => telLink(CONFIG.contacts.phoneExtra),
+    mailto: () => 'mailto:' + CONFIG.contacts.email,
+    instagram: () => CONFIG.social.instagram,
+    facebook: () => CONFIG.social.facebook,
+    directions: () => 'https://www.google.com/maps/dir/?api=1&destination=' + mapsQuery(),
+  };
+
+  const FORMATTERS = {
+    addressFull: () => {
+      const a = CONFIG.address;
+      return `${a.street}, ${a.district}, ${a.city} - ${a.state}, CEP ${a.zip}`;
+    },
+    responsibleLine: () => {
+      const b = CONFIG.business;
+      return `${b.responsible}, ${b.responsibleRole}, ${b.coren}`;
+    },
+  };
+
+  /* ==========================================================================
+     CORES, TEXTOS E LINKS A PARTIR DO CONFIG
+     ========================================================================== */
+  function applyConfig() {
+    const root = document.documentElement.style;
+    Object.entries(CONFIG.colors).forEach(([k, v]) => root.setProperty('--vc-' + k, v));
+
+    $$('[data-bind]').forEach((el) => {
+      const v = getPath(CONFIG, el.dataset.bind);
+      if (v != null) el.textContent = v;
+    });
+    $$('[data-fmt]').forEach((el) => {
+      const fn = FORMATTERS[el.dataset.fmt];
+      if (fn) el.textContent = fn();
+    });
+    $$('[data-link]').forEach((el) => {
+      const fn = LINKS[el.dataset.link];
+      if (fn) el.setAttribute('href', fn());
+    });
+
+    const map = $('#mapFrame');
+    const mapSrc = `https://www.google.com/maps?q=${mapsQuery()}&output=embed`;
+    if (map && map.getAttribute('src') !== mapSrc) map.setAttribute('src', mapSrc);
+
+    const year = $('#year');
+    if (year) year.textContent = new Date().getFullYear();
+  }
+
+  /* ==========================================================================
+     MENU / NAVBAR
+     ========================================================================== */
+  function initNav() {
+    const toggle = $('#menuToggle');
+    const menu = $('#mobileMenu');
+    const header = $('#siteHeader');
+
+    const setOpen = (open) => {
+      menu.hidden = !open;
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      $('use', toggle).setAttribute('href', open ? '#i-x' : '#i-menu');
+    };
+    toggle.addEventListener('click', () => setOpen(menu.hidden));
+    menu.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !menu.hidden) { setOpen(false); toggle.focus(); }
+    });
+    window.matchMedia('(min-width: 1280px)').addEventListener('change', (e) => { if (e.matches) setOpen(false); });
+
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+
+    // Destaca o link da seção visível
+    const links = $$('.nav-link');
+    const ids = [...new Set(links.map((l) => l.getAttribute('href')))];
+    const sections = ids.map((id) => document.querySelector(id)).filter(Boolean);
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        links.forEach((l) => {
+          const active = l.getAttribute('href') === '#' + en.target.id;
+          l.classList.toggle('is-active', active);
+          if (active) l.setAttribute('aria-current', 'true'); else l.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach((s) => io.observe(s));
+  }
+
+  /* ==========================================================================
+     ANIMAÇÕES DE ENTRADA
+     ========================================================================== */
+  function initReveal() {
+    const els = $$('.reveal');
+    if (reducedMotion() || !('IntersectionObserver' in window)) {
+      els.forEach((el) => el.classList.add('is-visible'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach((el) => io.observe(el));
+  }
+
+  /* ==========================================================================
+     SERVIÇOS
+     ========================================================================== */
+  function renderServices() {
+    const grid = $('#servicesGrid');
+    if (!grid) return;
+    grid.innerHTML = SERVICES.map((s) => {
+      let action;
+      if (s.action === 'call') {
+        action = `<a class="btn btn-urgent w-full" href="${telLink(CONFIG.contacts.phoneMain)}">${icon('phone', 'ico ico-sm')} Ligar agora</a>`;
+      } else if (s.action === 'whatsapp') {
+        action = `<a class="btn btn-outline w-full" href="${waLink(s.whatsappText)}" target="_blank" rel="noopener">${icon('whatsapp', 'ico ico-sm')} Quero saber mais</a>`;
+      } else {
+        action = `<button type="button" class="btn btn-primary w-full" data-service="${escapeHTML(s.id)}">Solicitar atendimento ${icon('arrow', 'ico ico-sm')}</button>`;
+      }
+      return `
+        <article class="card card-hover service-card reveal ${s.action === 'call' ? 'service-urgent' : ''}">
+          <span class="icon-bubble">${icon(s.icon, 'ico ico-lg')}</span>
+          ${s.tag ? `<p class="eyebrow">${escapeHTML(s.tag)}</p>` : ''}
+          <h3>${escapeHTML(s.title)}</h3>
+          <p class="desc">${escapeHTML(s.description)}</p>
+          ${s.note ? `<p class="mt-3"><span class="chip">${icon('clipboard', 'ico ico-xs')} ${escapeHTML(s.note)}</span></p>` : ''}
+          <div class="mt-auto pt-5">${action}</div>
+        </article>`;
+    }).join('');
+
+    grid.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-service]');
+      if (btn) goToBooking(btn.dataset.service);
+    });
+  }
+
+  /* Rola até o formulário e (opcionalmente) seleciona o serviço */
+  function goToBooking(serviceId, focusSelector) {
+    const sel = $('#f-servico');
+    if (serviceId && sel && Array.from(sel.options).some((o) => o.value === serviceId)) {
+      sel.value = serviceId;
+      clearFieldError('servico');
+    }
+    $('#agendar').scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+    const target = $(focusSelector || '#f-nome');
+    setTimeout(() => target && target.focus({ preventScroll: true }), reducedMotion() ? 0 : 650);
+  }
+
+  /* ==========================================================================
+     FAQ (acordeão acessível)
+     ========================================================================== */
+  function initFAQ() {
+    $$('.faq-trigger').forEach((btn) => {
+      const panel = document.getElementById(btn.getAttribute('aria-controls'));
+      btn.addEventListener('click', () => {
+        const open = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!open));
+        panel.hidden = open;
+      });
+    });
+  }
+
+  /* ==========================================================================
+     DATAS E HORÁRIOS (sempre no fuso de Belém)
+     ========================================================================== */
+  function nowInTZ() {
+    const parts = new Intl.DateTimeFormat('en-CA', {
+      timeZone: CONFIG.schedule.timezone, year: 'numeric', month: '2-digit', day: '2-digit',
+      hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
+    }).formatToParts(new Date());
+    const get = (t) => parts.find((p) => p.type === t).value;
+    return { date: `${get('year')}-${get('month')}-${get('day')}`, minutes: (Number(get('hour')) % 24) * 60 + Number(get('minute')) };
+  }
+  function addDays(dateStr, n) {
+    const [y, m, d] = dateStr.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, d + n)).toISOString().slice(0, 10);
+  }
+  function weekdayOf(dateStr) {
+    const [y, m, d] = dateStr.split('-').map(Number);
+    return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+  }
+  const formatDateBR = (s) => (s ? s.split('-').reverse().join('/') : '');
+  const minutesToHHMM = (t) => `${pad2(Math.floor(t / 60))}:${pad2(t % 60)}`;
+
+  function describeWorkdays() {
+    const names = ['domingo', 'segunda', 'terça', 'quarta', 'quinta', 'sexta', 'sábado'];
+    const days = [...CONFIG.schedule.workDays].sort((a, b) => a - b);
+    const consecutive = days.every((d, i) => i === 0 || d === days[i - 1] + 1);
+    let txt;
+    if (days.length === 7) txt = 'todos os dias';
+    else if (days.length > 2 && consecutive) txt = `de ${names[days[0]]} a ${names[days[days.length - 1]]}`;
+    else txt = days.map((d) => names[d]).join(', ').replace(/, ([^,]*)$/, ' e $1');
+    const { startHour, endHour } = CONFIG.schedule;
+    return `Agendamentos ${txt}, das ${pad2(startHour)}:00 às ${pad2(endHour)}:00.`;
+  }
+
+  function dateProblem(dateStr) {
+    const today = nowInTZ().date;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr)) return 'Informe uma data válida.';
+    if (dateStr < today) return 'Escolha uma data a partir de hoje.';
+    if (dateStr > addDays(today, CONFIG.schedule.maxDaysAhead)) return `Escolha uma data nos próximos ${CONFIG.schedule.maxDaysAhead} dias.`;
+    if (!CONFIG.schedule.workDays.includes(weekdayOf(dateStr))) return `Não agendamos neste dia da semana. ${describeWorkdays()}`;
+    return '';
+  }
+
+  function availableSlots(dateStr, busy = []) {
+    const { startHour, endHour, slotMinutes, minAdvanceHours } = CONFIG.schedule;
+    const now = nowInTZ();
+    const minStart = dateStr === now.date ? now.minutes + minAdvanceHours * 60 : -1;
+    const slots = [];
+    for (let t = startHour * 60; t + slotMinutes <= endHour * 60; t += slotMinutes) {
+      const value = minutesToHHMM(t);
+      slots.push({ value, label: `${value} – ${minutesToHHMM(t + slotMinutes)}`, disabled: t < minStart || busy.includes(value), busy: busy.includes(value) });
+    }
+    return slots;
+  }
+
+  const isScriptConfigured = () => /^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(APPS_SCRIPT_URL.trim());
+
+  async function fetchBusySlots(dateStr) {
+    if (!isScriptConfigured()) return [];
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), 8000);
+    try {
+      const res = await fetch(`${APPS_SCRIPT_URL}?action=slots&date=${encodeURIComponent(dateStr)}`, { signal: ctrl.signal });
+      const json = await res.json();
+      return Array.isArray(json.busy) ? json.busy : [];
+    } catch (err) {
+      console.warn('[Viana Care] Não foi possível consultar horários ocupados:', err);
+      return [];
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /* ==========================================================================
+     FORMULÁRIO DE AGENDAMENTO
+     ========================================================================== */
+  const FIELD_ORDER = ['nome', 'whatsapp', 'email', 'servico', 'tipo', 'cidade', 'bairro', 'endereco', 'data', 'horario', 'consentimento'];
+
+  function fieldEl(name) {
+    if (name === 'tipo') return $('#careTypes');
+    const map = { nome: '#f-nome', whatsapp: '#f-whatsapp', email: '#f-email', servico: '#f-servico', cidade: '#f-cidade', bairro: '#f-bairro', endereco: '#f-endereco', data: '#f-data', horario: '#f-horario', consentimento: '#f-consent' };
+    return $(map[name]);
+  }
+  function showFieldError(name, msg) {
+    const el = fieldEl(name);
+    const err = $('#err-' + name);
+    if (el) el.setAttribute('aria-invalid', 'true');
+    if (err) { err.textContent = msg; err.hidden = false; }
+  }
+  function clearFieldError(name) {
+    const el = fieldEl(name);
+    const err = $('#err-' + name);
+    if (el) el.removeAttribute('aria-invalid');
+    if (err) { err.textContent = ''; err.hidden = true; }
+  }
+
+  function maskPhone(value) {
+    const d = value.replace(/\D/g, '').slice(0, 11);
+    if (d.length <= 2) return d.length ? `(${d}` : '';
+    if (d.length <= 6) return `(${d.slice(0, 2)}) ${d.slice(2)}`;
+    if (d.length <= 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+    return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+  }
+
+  const careType = (value) => CONFIG.schedule.careTypes.find((t) => t.value === value);
+
+  function getFormData() {
+    const form = $('#bookingForm');
+    const val = (n) => (form.elements[n] ? String(form.elements[n].value || '').trim() : '');
+    const serviceId = val('servico');
+    const service = SERVICES.find((s) => s.id === serviceId);
+    const tipoEl = form.querySelector('input[name="tipo"]:checked');
+    return {
+      nome: val('nome').replace(/\s+/g, ' '),
+      whatsapp: val('whatsapp'),
+      email: val('email'),
+      servicoId: serviceId,
+      servico: service ? service.title : '',
+      tipo: tipoEl ? tipoEl.value : '',
+      cidade: val('cidade'),
+      bairro: val('bairro'),
+      endereco: val('endereco'),
+      data: val('data'),
+      horario: val('horario'),
+      observacoes: val('observacoes'),
+      consentimento: $('#f-consent').checked,
+      website: val('website'), // anti-spam
+    };
+  }
+
+  function validate(v) {
+    const errors = {};
+    if (v.nome.length < 3 || !v.nome.includes(' ')) errors.nome = 'Informe seu nome completo (nome e sobrenome).';
+    const digits = v.whatsapp.replace(/\D/g, '');
+    if (digits.length < 10 || digits.length > 11) errors.whatsapp = 'Informe um WhatsApp válido com DDD. Ex.: (91) 98124-3709.';
+    if (v.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.email)) errors.email = 'Informe um e-mail válido ou deixe em branco.';
+    if (!v.servicoId) errors.servico = 'Selecione o serviço.';
+    if (!v.tipo) errors.tipo = 'Selecione o tipo de atendimento.';
+    if (!v.cidade) errors.cidade = 'Selecione a cidade.';
+    if (v.bairro.length < 2) errors.bairro = 'Informe o bairro.';
+    const ct = careType(v.tipo);
+    if (ct && ct.needsAddress && v.endereco.length < 5) errors.endereco = 'Informe o endereço do atendimento.';
+    if (!v.data) errors.data = 'Escolha uma data.';
+    else { const p = dateProblem(v.data); if (p) errors.data = p; }
+    if (!v.horario) errors.horario = 'Escolha um horário.';
+    if (!v.consentimento) errors.consentimento = 'Para continuar, é preciso concordar com a Política de Privacidade.';
+    return errors;
+  }
+
+  function buildWhatsMessage(v) {
+    const lines = [
+      'Olá, Viana Care! Gostaria de solicitar um agendamento de avaliação.',
+      '',
+      `*Nome:* ${v.nome || '-'}`,
+      `*WhatsApp:* ${v.whatsapp || '-'}`,
+    ];
+    if (v.email) lines.push(`*E-mail:* ${v.email}`);
+    lines.push(
+      `*Serviço:* ${v.servico || '-'}`,
+      `*Atendimento:* ${v.tipo || '-'}`,
+      `*Cidade/Bairro:* ${[v.cidade, v.bairro].filter(Boolean).join(' / ') || '-'}`,
+    );
+    const ct = careType(v.tipo);
+    if (ct && ct.needsAddress) lines.push(`*Endereço:* ${v.endereco || '-'}`);
+    lines.push(
+      `*Data desejada:* ${formatDateBR(v.data) || '-'}`,
+      `*Horário desejado:* ${v.horario || '-'}`,
+    );
+    if (v.observacoes) lines.push(`*Observações:* ${v.observacoes}`);
+    return lines.join('\n');
+  }
+
+  function initForm() {
+    const form = $('#bookingForm');
+    if (!form) return;
+    const sel = $('#f-servico');
+    const city = $('#f-cidade');
+    const date = $('#f-data');
+    const time = $('#f-horario');
+    const phone = $('#f-whatsapp');
+    const addressInput = $('#f-endereco');
+    const result = $('#formResult');
+    const submitBtn = $('#submitBtn');
+
+    // Opções vindas do CONFIG (urgência e cursos ficam de fora)
+    SERVICES.filter((s) => s.action === 'schedule').forEach((s) => sel.add(new Option(s.title, s.id)));
+    CONFIG.schedule.cities.forEach((c) => city.add(new Option(c, c)));
+    $('#careTypes').innerHTML = CONFIG.schedule.careTypes.map((t) => `
+      <label class="radio-pill"><input type="radio" name="tipo" value="${escapeHTML(t.value)}"><span>${icon(t.value === 'Hospital' ? 'hospital' : t.needsAddress ? 'home' : 'pin', 'ico ico-xs')}${escapeHTML(t.value)}</span></label>`).join('');
+    $('#workdaysHint').textContent = describeWorkdays();
+
+    const today = nowInTZ().date;
+    date.min = today;
+    date.max = addDays(today, CONFIG.schedule.maxDaysAhead);
+
+    // Máscara do WhatsApp
+    phone.addEventListener('input', () => { phone.value = maskPhone(phone.value); });
+
+    // Endereço obrigatório só para domicílio/hospital
+    const updateAddress = () => {
+      const tipo = (form.querySelector('input[name="tipo"]:checked') || {}).value;
+      const ct = careType(tipo);
+      const needs = !ct || ct.needsAddress;
+      $('#addressWrap').hidden = !needs;
+      $('#clinicInfo').hidden = !ct || needs;
+      addressInput.required = needs;
+      if (ct && ct.hint) $('#hint-endereco').textContent = ct.hint;
+      if (!needs) clearFieldError('endereco');
+    };
+    form.addEventListener('change', (e) => {
+      if (e.target.name === 'tipo') { clearFieldError('tipo'); updateAddress(); }
+    });
+    updateAddress();
+
+    // Horários disponíveis conforme a data
+    let dateToken = 0;
+    const setTimePlaceholder = (txt) => {
+      time.innerHTML = '';
+      time.add(new Option(txt, ''));
+      time.disabled = true;
+    };
+    async function refreshSlots(keepValue) {
+      const d = date.value;
+      const token = ++dateToken;
+      const prev = keepValue ? time.value : '';
+      clearFieldError('data');
+      clearFieldError('horario');
+      if (!d) return setTimePlaceholder('Escolha uma data primeiro');
+      const problem = dateProblem(d);
+      if (problem) { showFieldError('data', problem); return setTimePlaceholder('Escolha outra data'); }
+      setTimePlaceholder('Verificando horários…');
+      const busy = await fetchBusySlots(d);
+      if (token !== dateToken) return; // o usuário trocou a data no meio da consulta
+      const slots = availableSlots(d, busy);
+      const free = slots.filter((s) => !s.disabled);
+      time.innerHTML = '';
+      if (!free.length) return setTimePlaceholder('Sem horários disponíveis nesta data');
+      time.add(new Option('Selecione o horário', ''));
+      slots.forEach((s) => {
+        const opt = new Option(s.busy ? `${s.label} (indisponível)` : s.label, s.value);
+        opt.disabled = s.disabled;
+        time.add(opt);
+      });
+      time.disabled = false;
+      if (prev && free.some((s) => s.value === prev)) time.value = prev;
+    }
+    date.addEventListener('change', () => refreshSlots(false));
+
+    // Limpa o erro ao corrigir
+    form.addEventListener('input', (e) => { const n = e.target.name; if (n && n !== 'tipo' && FIELD_ORDER.includes(n)) clearFieldError(n); });
+    $('#f-consent').addEventListener('change', () => clearFieldError('consentimento'));
+
+    // Botão "Prefiro enviar pelo WhatsApp"
+    $('#formWhatsBtn').addEventListener('click', () => {
+      window.open(waLink(buildWhatsMessage(getFormData())), '_blank', 'noopener');
+    });
+
+    const setLoading = (on) => {
+      submitBtn.disabled = on;
+      $('.spinner', submitBtn).hidden = !on;
+      $('.btn-text', submitBtn).textContent = on ? 'Enviando…' : 'Solicitar agendamento';
+      form.setAttribute('aria-busy', String(on));
+    };
+    const showResult = (type, html) => {
+      result.className = `result result-${type} mt-6`;
+      result.innerHTML = html;
+      result.hidden = false;
+      result.focus({ preventScroll: true });
+      result.scrollIntoView({ behavior: scrollBehavior(), block: 'nearest' });
+    };
+    const whatsFallback = (v, label = 'Enviar pelo WhatsApp') =>
+      `<a class="btn btn-whatsapp btn-sm mt-3" href="${waLink(buildWhatsMessage(v))}" target="_blank" rel="noopener">${icon('whatsapp', 'ico ico-sm')} ${label}</a>`;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      result.hidden = true;
+      FIELD_ORDER.forEach(clearFieldError);
+      const v = getFormData();
+      const errors = validate(v);
+      const names = FIELD_ORDER.filter((n) => errors[n]);
+      if (names.length) {
+        names.forEach((n) => showFieldError(n, errors[n]));
+        const first = names[0] === 'tipo' ? $('#careTypes input') : fieldEl(names[0]);
+        if (first) first.focus();
+        return;
+      }
+
+      if (!isScriptConfigured()) {
+        console.warn('[Viana Care] APPS_SCRIPT_URL ainda não foi configurada no CONFIG.');
+        showResult('info', `<p class="font-semibold">O agendamento on-line está em configuração.</p><p class="text-sm mt-1">Envie sua solicitação pelo WhatsApp — todos os dados já vão preenchidos.</p>${whatsFallback(v)}`);
+        return;
+      }
+
+      setLoading(true);
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), 20000);
+      try {
+        const payload = { ...v, origem: 'site', enviadoEm: new Date().toISOString() };
+        // Content-Type text/plain evita a requisição "preflight" (OPTIONS), que o Apps Script não aceita.
+        const res = await fetch(APPS_SCRIPT_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload),
+          signal: ctrl.signal,
+          redirect: 'follow',
+        });
+        const json = await res.json();
+        if (json.ok) {
+          showResult('success', `<div class="flex gap-3">${icon('check-circle', 'ico shrink-0')}<div><p class="font-semibold">Solicitação enviada! Entraremos em contato para confirmar.</p><p class="text-sm mt-1">Pedido: ${escapeHTML(v.servico)} · ${formatDateBR(v.data)} às ${escapeHTML(v.horario)}. Este horário ainda não está confirmado.</p></div></div>`);
+          form.reset();
+          updateAddress();
+          setTimePlaceholder('Escolha uma data primeiro');
+        } else if (json.code === 'CONFLICT') {
+          showResult('error', `<p class="font-semibold">Esse horário acabou de ficar indisponível.</p><p class="text-sm mt-1">Escolha outro horário ou envie sua solicitação pelo WhatsApp.</p>${whatsFallback(v)}`);
+          refreshSlots(false);
+        } else {
+          showResult('error', `<p class="font-semibold">Não foi possível enviar sua solicitação.</p><p class="text-sm mt-1">${escapeHTML(json.error || 'Tente novamente em instantes.')} Se preferir, envie pelo WhatsApp:</p>${whatsFallback(v)}`);
+        }
+      } catch (err) {
+        console.error('[Viana Care] Erro ao enviar agendamento:', err);
+        showResult('error', `<p class="font-semibold">Não foi possível enviar sua solicitação agora.</p><p class="text-sm mt-1">Verifique sua conexão ou envie pelo WhatsApp — os dados já vão preenchidos.</p>${whatsFallback(v)}`);
+      } finally {
+        clearTimeout(timer);
+        setLoading(false);
+      }
+    });
+  }
+
+  /* ==========================================================================
+     CHATBOT (fluxo guiado, sem IA externa)
+     ========================================================================== */
+  function initChatbot() {
+    const C = CONFIG.CHATBOT;
+    const toggle = $('#chatToggle');
+    const panel = $('#chatPanel');
+    const body = $('#chatBody');
+    const log = $('#chatLog');
+    const quick = $('#chatQuick');
+    const form = $('#chatForm');
+    const input = $('#chatInput');
+    let started = false;
+
+    const open = () => {
+      panel.hidden = false;
+      toggle.setAttribute('aria-expanded', 'true');
+      if (!started) { started = true; bot(C.greeting, { instant: true }); renderMenu(); }
+      setTimeout(() => (quick.querySelector('button') || input).focus(), 30);
+    };
+    const close = () => {
+      panel.hidden = true;
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.focus();
+    };
+    toggle.addEventListener('click', () => (panel.hidden ? open() : close()));
+    $('#chatClose').addEventListener('click', close);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !panel.hidden && !$('#privacyDialog').open) close();
+    });
+
+    const scrollDown = () => { body.scrollTop = body.scrollHeight; };
+
+    function actionHTML(a) {
+      if (a.href) {
+        const ext = /^https?:/.test(a.href);
+        return `<a class="btn ${a.style || 'btn-outline'}" href="${escapeHTML(a.href)}" ${ext ? 'target="_blank" rel="noopener"' : ''}>${a.icon ? icon(a.icon, 'ico ico-xs') : ''}${escapeHTML(a.label)}</a>`;
+      }
+      return `<button type="button" class="btn ${a.style || 'btn-outline'}" data-chat-action="${escapeHTML(a.action)}" ${a.service ? `data-chat-service="${escapeHTML(a.service)}"` : ''}>${a.icon ? icon(a.icon, 'ico ico-xs') : ''}${escapeHTML(a.label)}</button>`;
+    }
+
+    function addMessage(html, cls) {
+      const li = document.createElement('li');
+      li.className = `msg ${cls}`;
+      li.innerHTML = html;
+      log.appendChild(li);
+      scrollDown();
+      return li;
+    }
+
+    /* Mensagem do assistente. opts: { list, actions, urgent, instant, html } */
+    function bot(text, opts = {}) {
+      const render = () => {
+        let html = opts.html ? text : `<p>${escapeHTML(text)}</p>`;
+        if (opts.list) html += `<ul>${opts.list.map((i) => `<li>${escapeHTML(i)}</li>`).join('')}</ul>`;
+        if (opts.footer) html += `<p class="mt-2 text-xs text-ink/70">${escapeHTML(opts.footer)}</p>`;
+        if (opts.actions && opts.actions.length) html += `<div class="msg-actions">${opts.actions.map(actionHTML).join('')}</div>`;
+        const li = addMessage(html, opts.urgent ? 'msg-bot msg-urgent' : 'msg-bot');
+        if (opts.urgent) li.setAttribute('role', 'alert');
+      };
+      if (opts.instant || reducedMotion()) return render();
+      const typing = document.createElement('li');
+      typing.className = 'typing';
+      typing.setAttribute('aria-hidden', 'true');
+      typing.innerHTML = '<span></span><span></span><span></span>';
+      log.appendChild(typing);
+      scrollDown();
+      setTimeout(() => { typing.remove(); render(); }, 450);
+    }
+    const user = (text) => addMessage(`<p>${escapeHTML(text)}</p>`, 'msg-user');
+
+    function renderMenu() {
+      quick.innerHTML = C.menu.map((m) => `<button type="button" class="quick-btn ${m.id === 'urgencia' ? 'urgent' : ''}" data-chat-option="${m.id}">${escapeHTML(m.label)}</button>`).join('');
+    }
+
+    const phone = CONFIG.contacts;
+    const A = {
+      schedule: { label: 'Agendar avaliação', action: 'agendar', icon: 'calendar', style: 'btn-primary' },
+      whats: { label: 'Falar no WhatsApp', href: waLink(CONFIG.whatsappMessages.team), icon: 'whatsapp', style: 'btn-whatsapp' },
+      callUrgent: { label: `Ligar ${phone.phoneMainDisplay}`, href: telLink(phone.phoneMain), icon: 'phone', style: 'btn-urgent' },
+      call192: { label: 'Ligar 192 (SAMU)', href: 'tel:192', icon: 'phone', style: 'btn-outline' },
+    };
+
+    function showUrgent() {
+      bot(C.urgentNotice, { urgent: true, actions: [A.call192, A.callUrgent] });
+    }
+
+    /* Responde a um tópico (botão do menu ou palavra-chave) */
+    function answer(id, extra = {}) {
+      switch (id) {
+        case 'servicos':
+          return bot(C.answers.servicos, {
+            list: SERVICES.map((s) => s.title + (s.tag && !s.title.includes(s.tag) ? ` (${s.tag})` : '')),
+            footer: C.answers.servicosFooter,
+            actions: [{ label: 'Ver serviços', action: 'ver-servicos' }, A.schedule],
+          });
+        case 'como': return bot(C.answers.como, { actions: [A.schedule] });
+        case 'cuidador': return bot(C.answers.cuidador, { actions: [{ ...A.schedule, service: 'cuidador' }, A.whats] });
+        case 'areas': return bot(C.answers.areas, { actions: [A.schedule] });
+        case 'agendar':
+          bot(C.answers.agendar);
+          setTimeout(() => {
+            if (window.innerWidth < 1024) { panel.hidden = true; toggle.setAttribute('aria-expanded', 'false'); }
+            goToBooking(extra.service || '', '#f-nome');
+          }, reducedMotion() ? 0 : 900);
+          return;
+        case 'urgencia':
+          bot(C.answers.urgencia, { actions: [A.callUrgent] });
+          return setTimeout(showUrgent, reducedMotion() ? 0 : 500);
+        case 'whatsapp': return bot(C.answers.whatsapp, { actions: [A.whats] });
+        case 'precos': return bot(C.answers.precos, { actions: [A.schedule, A.whats] });
+        case 'clinico': return bot(C.answers.clinico, { actions: [A.schedule, A.whats] });
+        case 'cursos': return bot(C.answers.cursos, { actions: [{ label: 'Quero saber mais', href: waLink(CONFIG.whatsappMessages.courses), icon: 'whatsapp', style: 'btn-whatsapp' }] });
+        case 'contato': return bot(C.answers.contato, { actions: [A.whats] });
+        case 'endereco': return bot(C.answers.endereco, { actions: [{ label: 'Como chegar', href: LINKS.directions(), icon: 'route' }] });
+        case 'saudacao': return bot(C.answers.saudacao);
+        case 'agradecimento': return bot(C.answers.agradecimento);
+        default: return bot(C.answers.fallback, { actions: [A.whats] });
+      }
+    }
+
+    function matches(text, list) {
+      return list.some((k) => {
+        const kw = normalize(k).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+        return new RegExp(`(^|[^a-z0-9])${kw}([^a-z0-9]|$)`).test(text);
+      });
+    }
+
+    function handleFreeText(raw) {
+      const text = normalize(raw);
+      if (!text) return;
+      user(raw);
+      if (matches(text, C.urgencyKeywords)) return showUrgent();
+      const K = C.keywords;
+      const order = ['clinico', 'precos', 'urgencia', 'cuidador', 'cursos', 'endereco', 'agendar', 'areas', 'como', 'contato', 'servicos', 'agradecimento', 'saudacao'];
+      const topic = order.find((t) => K[t] && matches(text, K[t]));
+      answer(topic || 'fallback');
+    }
+
+    quick.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-chat-option]');
+      if (!b) return;
+      user(b.textContent);
+      answer(b.dataset.chatOption);
+    });
+    log.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-chat-action]');
+      if (!b) return;
+      const act = b.dataset.chatAction;
+      if (act === 'ver-servicos') {
+        if (window.innerWidth < 1024) { panel.hidden = true; toggle.setAttribute('aria-expanded', 'false'); }
+        $('#servicos').scrollIntoView({ behavior: scrollBehavior() });
+      } else {
+        user(b.textContent.trim());
+        answer(act, { service: b.dataset.chatService });
+      }
+    });
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = input.value;
+      input.value = '';
+      handleFreeText(v);
+    });
+  }
+
+  /* ==========================================================================
+     POLÍTICA DE PRIVACIDADE (modal) E AVISO LGPD
+     ========================================================================== */
+  function initPrivacy() {
+    const dlg = $('#privacyDialog');
+    let lastFocus = null;
+    $$('[data-open-privacy]').forEach((b) => b.addEventListener('click', (e) => {
+      e.preventDefault();
+      lastFocus = document.activeElement;
+      if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+      $('#privacyClose').focus();
+    }));
+    const closeDlg = () => { if (typeof dlg.close === 'function') dlg.close(); else dlg.removeAttribute('open'); };
+    $('#privacyClose').addEventListener('click', closeDlg);
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) closeDlg(); });
+    dlg.addEventListener('close', () => { if (lastFocus) lastFocus.focus(); });
+  }
+
+  function initNotice() {
+    const notice = $('#lgpdNotice');
+    let dismissed = false;
+    try { dismissed = localStorage.getItem('vc_privacy_notice') === '1'; } catch (e) { /* navegação privada */ }
+    if (dismissed) return;
+    notice.hidden = false;
+    const setH = () => document.documentElement.style.setProperty('--notice-h', notice.offsetHeight + 'px');
+    setH();
+    window.addEventListener('resize', setH);
+    $('#noticeOk').addEventListener('click', () => {
+      notice.hidden = true;
+      document.documentElement.style.setProperty('--notice-h', '0px');
+      window.removeEventListener('resize', setH);
+      try { localStorage.setItem('vc_privacy_notice', '1'); } catch (e) { /* ignora */ }
+    });
+  }
+
+  /* ==========================================================================
+     DEPOIMENTOS EM VÍDEO — só um toca por vez
+     ========================================================================== */
+  function initTestimonialVideos() {
+    const videos = $$('#depoimentos video');
+    videos.forEach((v) => v.addEventListener('play', () => {
+      videos.forEach((other) => { if (other !== v && !other.paused) other.pause(); });
+    }));
+  }
+
+  /* ==========================================================================
+     INICIALIZAÇÃO
+     ========================================================================== */
+  applyConfig();
+  renderServices();
+  initNav();
+  initFAQ();
+  initForm();
+  initChatbot();
+  initPrivacy();
+  initNotice();
+  initTestimonialVideos();
+  initReveal();
+  </script>
+</body>
+</html>
