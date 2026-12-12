@@ -721,7 +721,7 @@
            - Vídeos: assets/depoimentos/depoimento-1.mp4, -2, -3 (MP4/H.264 vertical, até ~10 MB cada).
            - Capas (imagem antes do play): assets/depoimentos/capa-1.jpg, -2, -3 (atributo poster da tag <video>).
            - Frase: linha <p class="vc-quote ...">. Nome/bairro: <figcaption>.
-           Se um arquivo de vídeo não existir, o card mostra um quadro "Vídeo a inserir".
+           Se o vídeo não carregar (arquivo ausente ou navegador sem suporte a MP4, como o preview interno do VS Code), o card mostra "Não foi possível carregar o vídeo".
            Para ter mais ou menos depoimentos, copie ou apague um bloco <figure>...</figure> inteiro. -->
     <section id="depoimentos" class="section">
       <div class="container-vc">
@@ -733,19 +733,19 @@
         <div class="grid md:grid-cols-3 gap-6">
           <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
             <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-1.mp4" poster="assets/depoimentos/capa-1.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
-            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-1.mp4</span></span></div></div>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Não foi possível carregar o vídeo<br><span class="font-normal text-xs">assets/depoimentos/depoimento-1.mp4</span></span></div></div>
             <p class="vc-quote mt-4 text-ink/80 italic">“Sentindo dor após jogar futebol ou praticar esporte?”</p>
             <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Rodrigo · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
           </figure>
           <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
             <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-2.mp4" poster="assets/depoimentos/capa-2.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
-            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-2.mp4</span></span></div></div>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Não foi possível carregar o vídeo<br><span class="font-normal text-xs">assets/depoimentos/depoimento-2.mp4</span></span></div></div>
             <p class="vc-quote mt-4 text-ink/80 italic">“Chegar com dor e sair com alívio 🤍”</p>
             <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Crey · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
           </figure>
           <figure class="card p-4 reveal w-full max-w-[22rem] mx-auto">
             <video class="w-full aspect-[9/16] object-cover rounded-xl bg-navy" src="assets/depoimentos/depoimento-3.mp4" poster="assets/depoimentos/capa-3.jpg" controls preload="metadata" playsinline aria-label="Depoimento em vídeo de paciente da Viana Care" onerror="this.hidden=true;this.nextElementSibling.hidden=false"></video>
-            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Vídeo a inserir<br><span class="font-normal text-xs">assets/depoimentos/depoimento-3.mp4</span></span></div></div>
+            <div class="ph-img aspect-[9/16] rounded-xl" hidden><div class="ph-label"><svg class="ico ico-lg text-leaf" aria-hidden="true"><use href="#i-quote"></use></svg><span>Não foi possível carregar o vídeo<br><span class="font-normal text-xs">assets/depoimentos/depoimento-3.mp4</span></span></div></div>
             <p class="vc-quote mt-4 text-ink/80 italic">“Não é só sobre aplicar uma técnica ou usar um equipamento de última geração. É sobre devolver a dignidade e a esperança de viver sem dor.”</p>
             <figcaption class="mt-3 text-sm font-semibold text-navy">Paciente Helen · <span class="font-normal text-ink/70">Marambaia</span></figcaption>
           </figure>
