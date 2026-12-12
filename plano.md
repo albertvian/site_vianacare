@@ -6,6 +6,19 @@ Guia para se orientar no código, configurar o que falta e publicar o site.
 
 ---
 
+## 0. Próximos passos (em ordem)
+
+1. **Colocar o site no ar** pelo GitHub Pages (seção 8). Leva 5 minutos e já dá um link para mostrar ao Patrick.
+2. **Revisar tudo com o Patrick** pelo link: textos, nomes dos depoimentos (Crey/Clei), frase da Helen, dias e horários de atendimento. Anotar as mudanças.
+3. **Pegar as autorizações por escrito** de quem aparece nas fotos e vídeos.
+4. **Ativar o agendamento** no Google Agenda (seção 5) com a conta vianacare77@gmail.com e colar a URL `/exec` no `index.html`.
+5. **Aplicar as mudanças** anotadas no passo 2, fazer commit + push e testar o formulário de verdade (roteiro da seção 7).
+6. **Preencher o endereço do site** nas tags de SEO (seção 6, "Depois que o site estiver no ar").
+7. **Divulgar**: Perfil da Empresa no Google, bio do Instagram, Facebook, WhatsApp Business.
+8. (Opcional) Domínio próprio e revisão jurídica da Política de Privacidade.
+
+---
+
 ## 1. Estrutura de arquivos
 
 ```
@@ -13,16 +26,24 @@ viana-care/
 ├── index.html        ← o site inteiro (HTML + CSS + JavaScript)
 ├── apps-script.gs    ← código do Google Apps Script (agenda + e-mails)
 ├── plano.md          ← este guia
-├── assets/           ← coloque aqui logo, fotos e imagem de compartilhamento
-│   ├── logo.png         (a criar — logo oficial)
-│   ├── og-image.jpg     (a criar — 1200x630, aparece ao compartilhar o link)
-│   ├── hero.jpg         (opcional — foto do topo)
-│   ├── patrick.jpg      (opcional — foto do profissional)
-│   └── espaco-1.jpg …   (opcional — fotos da clínica)
+├── assets/
+│   ├── logo.png         ✅ logo oficial (fundo transparente, 880x187)
+│   ├── favicon.png      ✅ ícone da aba (cruz da logo)
+│   ├── og-image.jpg     ✅ 1200x630, aparece ao compartilhar o link no WhatsApp/redes
+│   ├── hero.jpg         ✅ foto do topo (Patrick em atendimento)
+│   ├── patrick.jpg      ✅ foto da seção Sobre
+│   ├── espaco-1/2/3.jpg ✅ fotos da clínica
+│   └── depoimentos/
+│       ├── depoimento-1/2/3.mp4  ✅ vídeos (MP4 H.264, vertical 720x1280)
+│       └── capa-1/2/3.jpg        ✅ imagem mostrada antes do play
 └── .vscode/extensions.json  ← sugere a extensão Live Server
 ```
 
-**Para visualizar:** abra a pasta no VS Code, instale a extensão **Live Server** (o VS Code sugere sozinho), clique com o botão direito no `index.html` → **Open with Live Server**. Também funciona abrindo o arquivo direto no navegador.
+> A pasta `OneDrive\Desktop\viana_care` tem uma **cópia antiga** do site. A versão certa é esta (`Downloads\viana-care\viana-care`), que está no GitHub.
+
+**Para visualizar:** abra a pasta no VS Code, instale a extensão **Live Server** (o VS Code sugere sozinho), clique com o botão direito no `index.html` → **Open with Live Server**. O site abre no **Chrome/Edge**. Também funciona abrindo o arquivo com dois cliques no Explorador de Arquivos.
+
+> ⚠️ **Os vídeos não tocam dentro do VS Code** (preview interno / Simple Browser / Live Preview): o VS Code não tem suporte a vídeo MP4. Nesse caso o card mostra "Não foi possível carregar o vídeo". Abra no Chrome ou Edge.
 
 ---
 
@@ -31,21 +52,21 @@ viana-care/
 | Marcador (busque com Ctrl+F) | Linha ≈ | O que é |
 |---|---|---|
 | `SEO` | 7 | `<title>`, meta description, Open Graph, favicon |
-| `CORES (valores iniciais` | 58 | Variáveis de cor + todo o CSS próprio (botões, cards, chatbot, formulário) |
-| `DADOS ESTRUTURADOS` | 295 | JSON-LD (MedicalBusiness) para o Google — **editar à mão** se mudar dados |
-| `ÍCONES (sprite SVG` | 342 | Todos os ícones e a cruz da logo (fallback) |
-| `01 · NAVBAR` | 403 | Barra de urgência, logo, menu, botão "Agendar avaliação", menu mobile |
-| `LOGO: coloque` | 417 | Onde entra `assets/logo.png` (aparece também no rodapé) |
-| `02 · HERO` | 474 | Título principal, botões e selos |
-| `FOTO DO HERO` | 509 | Placeholder da foto do topo |
-| `03 · SOBRE` | 531 | Texto sobre Patrick e a Viana Care |
-| `FOTO DO PROFISSIONAL` | 535 | Placeholder da foto do Patrick |
-| `04 · SERVIÇOS` | 584 | Grade dos cards (o conteúdo vem do `CONFIG.SERVICES`) |
-| `05 · DIFERENCIAIS` | 609 | 4 blocos + faixa com degradê (CTA) |
-| `06 · NOSSO ESPAÇO` | 657 | Endereço + galeria |
-| `GALERIA` | 676 | Placeholders das fotos da clínica |
-| `07 · COMO FUNCIONA` | 692 | 4 passos |
-| `08 · DEPOIMENTOS` | 725 | 3 cards de vídeo (`assets/depoimentos/depoimento-1.mp4`…) |
+| `CORES (valores iniciais` | 59 | Variáveis de cor + todo o CSS próprio (botões, cards, chatbot, formulário) |
+| `DADOS ESTRUTURADOS` | 296 | JSON-LD (MedicalBusiness) para o Google — **editar à mão** se mudar dados |
+| `ÍCONES (sprite SVG` | 343 | Todos os ícones e a cruz da logo (fallback) |
+| `01 · NAVBAR` | 404 | Barra de urgência, logo, menu, botão "Agendar avaliação", menu mobile |
+| `LOGO: coloque` | 418 | Onde entra `assets/logo.png` (aparece também no rodapé) |
+| `02 · HERO` | 475 | Título principal, botões e selos |
+| `FOTO DO HERO` | 510 | Foto do topo (`assets/hero.jpg`) |
+| `03 · SOBRE` | 526 | Texto sobre Patrick e a Viana Care |
+| `FOTO DO PROFISSIONAL` | 530 | Foto do Patrick (`assets/patrick.jpg`) |
+| `04 · SERVIÇOS` | 573 | Grade dos cards (o conteúdo vem do `CONFIG.SERVICES`) |
+| `05 · DIFERENCIAIS` | 598 | 4 blocos + faixa com degradê (CTA) |
+| `06 · NOSSO ESPAÇO` | 646 | Endereço + galeria |
+| `GALERIA` | 665 | Fotos da clínica (`assets/espaco-1/2/3.jpg`) |
+| `07 · COMO FUNCIONA` | 684 | 4 passos |
+| `08 · DEPOIMENTOS` | 717 | 3 cards de vídeo: vídeo, capa, frase e nome/bairro de cada paciente |
 | `09 · FAQ` | 756 | 6 perguntas (acordeão) |
 | `10 · AGENDAMENTO` | 812 | Formulário `#bookingForm` |
 | `11 · CONTATO` | 960 | Telefones, e-mail, endereço, redes, mapa |
@@ -57,6 +78,7 @@ viana-care/
 | `CONFIG — EDITE AQUI` | 1172 | **Tudo o que é editável** (ver seção 3) |
 | `function initForm` | 1737 | Lógica do formulário (validação, horários, envio) |
 | `function initChatbot` | 1896 | Lógica do chatbot |
+| `function initTestimonialVideos` | 2096 | Faz só um vídeo de depoimento tocar por vez |
 
 ---
 
@@ -115,27 +137,36 @@ Os textos com `data-bind` / `data-fmt` / `data-link` no HTML são preenchidos au
 
 ---
 
-## 6. Checklist do que o cliente ainda precisa fornecer/configurar
+## 6. Checklist
 
-### Obrigatório antes de publicar
-- [ ] Publicar o Apps Script e colar a URL em `APPS_SCRIPT_URL` (seção 5)
+### ✅ Já feito
 - [x] Logo oficial em `assets/logo.png` (recortada da arte enviada, fundo transparente)
-- [ ] Conferir com o Patrick os dias e horários de agendamento (`schedule.workDays`, `startHour`, `endHour`) — hoje: seg–sex, 08:00–18:00
-- [ ] Revisar a Política de Privacidade (texto-base LGPD) com assessoria jurídica
-- [ ] Validar com o Patrick todos os textos (descrições dos serviços, Sobre, FAQ)
-
-### Conteúdo
-- [x] Foto do Patrick (`assets/patrick.jpg`) e foto do hero (`assets/hero.jpg`) — **o paciente do hero aparece: ter autorização por escrito dele**
-- [x] Fotos da clínica (`espaco-1/2/3.jpg`)
-- [x] 3 depoimentos em vídeo em `assets/depoimentos/` (com capas `capa-1/2/3.jpg`) — **guardar a autorização por escrito de cada paciente**
-- [x] Imagem de compartilhamento `assets/og-image.jpg` (1200x630)
 - [x] Favicon `assets/favicon.png` (cruz da logo)
+- [x] Imagem de compartilhamento `assets/og-image.jpg` (1200x630)
+- [x] Foto do topo (`assets/hero.jpg`) e foto do Patrick (`assets/patrick.jpg`)
+- [x] Fotos da clínica (`espaco-1/2/3.jpg`)
+- [x] 3 depoimentos em vídeo em `assets/depoimentos/` (com capas `capa-1/2/3.jpg`), frases e nomes preenchidos
+- [x] Código no GitHub: `github.com/albertvian/site_vianacare`
 
-### Depois que tiver domínio
-- [ ] Descomentar `<link rel="canonical">` e `og:url` com o domínio
-- [ ] Trocar `og:image` pela URL completa
-- [ ] Adicionar `url`, `logo` e `image` no JSON-LD (instrução no comentário)
-- [ ] Cadastrar/atualizar o **Perfil da Empresa no Google** com o mesmo nome, endereço e telefone do site
+### Conferir (conteúdo)
+- [ ] Nome do paciente do vídeo 2: no card está **"Crey"**, na legenda do vídeo aparece **"Clei"** — qual é o certo?
+- [ ] Frase do card da **Helen**: o texto parece da clínica, não dela. Se ela não disse isso, troque por algo que ela fala no vídeo (está entre aspas com o nome dela)
+- [ ] **Autorização por escrito** (assinada) de cada pessoa que aparece: paciente da foto do topo + Rodrigo, Clei/Crey e Helen dos vídeos. Guardar as cópias
+- [ ] Apagar de `assets/depoimentos/LEIA-ME.txt` as linhas com caminhos do computador (`c:\Users\...`) — esse arquivo também fica público
+
+### Obrigatório antes de divulgar o site
+- [ ] Publicar o Apps Script e colar a URL em `APPS_SCRIPT_URL` (seção 5)
+- [ ] Conferir com o Patrick os dias e horários de agendamento (`schedule.workDays`, `startHour`, `endHour`) — hoje: seg–sex, 08:00–18:00 (mudar igual no `apps-script.gs`)
+- [ ] Validar com o Patrick todos os textos (descrições dos serviços, Sobre, FAQ)
+- [ ] Revisar a Política de Privacidade (texto-base LGPD) com assessoria jurídica
+- [ ] Ativar o GitHub Pages (seção 8)
+
+### Depois que o site estiver no ar
+- [ ] Descomentar `<link rel="canonical">` e `og:url` com o endereço do site
+- [ ] Trocar `og:image` pela URL completa (`https://…/assets/og-image.jpg`)
+- [ ] Trocar `SEU-DOMINIO` no JSON-LD (`url`, `logo`, `image`)
+- [ ] Cadastrar/atualizar o **Perfil da Empresa no Google** com o mesmo nome, endereço e telefone do site, e colocar o link do site
+- [ ] Colocar o link do site na bio do Instagram `@vianacare.belem` e no Facebook
 - [ ] Enviar o site ao Google Search Console
 
 ### Boas práticas (saúde)
@@ -160,17 +191,26 @@ Os textos com `data-bind` / `data-fmt` / `data-link` no HTML são preenchidos au
    - Horários já ocupados na agenda aparecem como "(indisponível)".
 5. **Chatbot:** abrir, testar o menu, digitar "sangramento" (aviso de emergência), "quanto custa" (valores na avaliação), "qual pomada usar" (não dá orientação clínica). `Esc` fecha.
 6. **FAQ** abre e fecha; **Política de Privacidade** abre no rodapé e no formulário.
+7. **Depoimentos** (no Chrome/Edge, não no preview do VS Code): os 3 vídeos mostram a capa, tocam com som, e ao dar play num o outro pausa. Testar também no celular (Android e iPhone).
+8. **Compartilhamento:** mandar o link no WhatsApp e ver se aparece a imagem com a logo (só funciona com o site já publicado).
 
 ---
 
-## 8. Publicação (opções simples)
+## 8. Publicação (GitHub Pages)
 
-O site é estático (só arquivos), então pode ir para qualquer hospedagem:
-- **Netlify** ou **Vercel** (arrastar a pasta, grátis, HTTPS automático)
-- **GitHub Pages**
-- Hospedagem comum (Hostinger, Locaweb etc.) via gerenciador de arquivos/FTP
+O código já está em **github.com/albertvian/site_vianacare**. Para colocar no ar (grátis, com HTTPS):
 
-Depois, apontar o domínio (ex.: `vianacare.com.br`) nas configurações da hospedagem.
+1. Abrir o repositório no GitHub → **Settings** → **Pages** (menu da esquerda).
+2. Em **Build and deployment** → *Source*: **Deploy from a branch**.
+3. *Branch*: **main**, pasta **/ (root)** → **Save**.
+4. Esperar 1–3 minutos. O site fica em **https://albertvian.github.io/site_vianacare/** (o endereço aparece no topo da página Pages).
+5. Testar no celular e no computador (roteiro da seção 7).
+
+**Para atualizar o site depois** (no VS Code, aba *Source Control* `Ctrl+Shift+G`): escrever uma mensagem → **Commit** → **Sync/Push**. Em 1–2 minutos o site atualiza.
+
+> ⚠️ O repositório é **público**: qualquer pessoa pode baixar os arquivos, inclusive os vídeos e fotos dos pacientes. Se preferir, em *Settings → General → Danger Zone* dá para torná-lo privado, mas o GitHub Pages em repositório privado exige plano pago. Alternativa grátis com repositório privado: **Netlify** (conecta no GitHub ou arrasta a pasta).
+
+**Domínio próprio (opcional, ex.: `vianacare.com.br`):** registrar no **registro.br** (≈ R$ 40/ano) → em *Settings → Pages → Custom domain* digitar o domínio → no registro.br criar os registros DNS que o GitHub indicar → marcar **Enforce HTTPS**. Depois trocar o endereço nas tags da seção 6 ("Depois que o site estiver no ar").
 
 ---
 
