@@ -62,7 +62,7 @@ const CONFIG = {
   NOTIFY_EMAIL: 'vianacare77@gmail.com',  // quem recebe o aviso de nova solicitação (Patrick)
   TIMEZONE: 'America/Belem',
 
-  WORK_DAYS: [1, 2, 3, 4, 5],             // 0=domingo, 1=segunda ... 6=sábado
+  WORK_DAYS: [0, 1, 2, 3, 4, 5, 6],       // 0=domingo, 1=segunda ... 6=sábado (todos os dias)
   START_HOUR: 8,                          // primeiro horário 08:00
   END_HOUR: 18,                           // último horário termina 18:00
   SLOT_MINUTES: 60,

@@ -8,14 +8,16 @@ Guia para se orientar no código, configurar o que falta e publicar o site.
 
 ## 0. Próximos passos (em ordem)
 
-1. **Colocar o site no ar** pelo GitHub Pages (seção 8). Leva 5 minutos e já dá um link para mostrar ao Patrick.
-2. **Revisar tudo com o Patrick** pelo link: textos, nomes dos depoimentos (Crey/Clei), frase da Helen, dias e horários de atendimento. Anotar as mudanças.
-3. **Pegar as autorizações por escrito** de quem aparece nas fotos e vídeos.
-4. **Ativar o agendamento** no Google Agenda (seção 5) com a conta vianacare77@gmail.com e colar a URL `/exec` no `index.html`.
-5. **Aplicar as mudanças** anotadas no passo 2, fazer commit + push e testar o formulário de verdade (roteiro da seção 7).
-6. **Preencher o endereço do site** nas tags de SEO (seção 6, "Depois que o site estiver no ar").
-7. **Divulgar**: Perfil da Empresa no Google, bio do Instagram, Facebook, WhatsApp Business.
-8. (Opcional) Domínio próprio e revisão jurídica da Política de Privacidade.
+**Site no ar:** https://albertvian.github.io/site_vianacare/
+
+1. ✅ Site publicado no GitHub Pages.
+2. ✅ Agendamento ligado ao Google Agenda (URL `/exec` no `index.html`), todos os dias, 08:00–18:00.
+3. ✅ Endereço do site preenchido nas tags de SEO (canonical, og:url, og:image, JSON-LD).
+4. **Atualizar o Apps Script no Google** com o `apps-script.gs` novo (todos os dias): colar o código → Salvar → Implantar → Gerenciar implantações → ✏️ → Nova versão → Implantar.
+5. **Testar o agendamento de verdade** no site publicado (seção 7, item 4): marcar um horário de teste num sábado ou domingo, conferir o evento no Google Agenda e o e-mail, e depois apagar o evento.
+6. **Pegar as autorizações por escrito** de quem aparece nas fotos e vídeos.
+7. **Divulgar**: Perfil da Empresa no Google, bio do Instagram, Facebook, WhatsApp Business. Testar o link no WhatsApp (deve aparecer a imagem com a logo).
+8. (Opcional) Google Search Console, domínio próprio e revisão jurídica da Política de Privacidade.
 
 ---
 
@@ -145,26 +147,22 @@ Os textos com `data-bind` / `data-fmt` / `data-link` no HTML são preenchidos au
 - [x] Imagem de compartilhamento `assets/og-image.jpg` (1200x630)
 - [x] Foto do topo (`assets/hero.jpg`) e foto do Patrick (`assets/patrick.jpg`)
 - [x] Fotos da clínica (`espaco-1/2/3.jpg`)
-- [x] 3 depoimentos em vídeo em `assets/depoimentos/` (com capas `capa-1/2/3.jpg`), frases e nomes preenchidos
+- [x] 3 depoimentos em vídeo em `assets/depoimentos/` (com capas `capa-1/2/3.jpg`): Rodrigo, Clei e Helen ("Cuidado, respeito e saúde.")
+- [x] Assets limpos: só ficam os arquivos usados pelo site (os `LEIA-ME.txt` foram removidos; as instruções estão neste plano)
 - [x] Código no GitHub: `github.com/albertvian/site_vianacare`
+- [x] Site publicado no GitHub Pages: https://albertvian.github.io/site_vianacare/
+- [x] Apps Script publicado e URL colada em `APPS_SCRIPT_URL`
+- [x] Dias e horários confirmados: **todos os dias, 08:00–18:00** (`schedule.workDays` no site = `WORK_DAYS` no `apps-script.gs`)
+- [x] Textos revisados (serviços, Sobre, FAQ, depoimentos)
+- [x] Endereço do site em canonical, og:url, og:image e JSON-LD
 
-### Conferir (conteúdo)
-- [ ] Nome do paciente do vídeo 2: no card está **"Crey"**, na legenda do vídeo aparece **"Clei"** — qual é o certo?
-- [ ] Frase do card da **Helen**: o texto parece da clínica, não dela. Se ela não disse isso, troque por algo que ela fala no vídeo (está entre aspas com o nome dela)
-- [ ] **Autorização por escrito** (assinada) de cada pessoa que aparece: paciente da foto do topo + Rodrigo, Clei/Crey e Helen dos vídeos. Guardar as cópias
-- [ ] Apagar de `assets/depoimentos/LEIA-ME.txt` as linhas com caminhos do computador (`c:\Users\...`) — esse arquivo também fica público
+### Falta
+- [ ] Atualizar o código no script.google.com com o `apps-script.gs` novo e implantar **nova versão** (senão o servidor recusa sábado e domingo)
+- [ ] Testar um agendamento de verdade no site publicado (e apagar o evento de teste)
+- [ ] **Autorização por escrito** (assinada) de cada pessoa que aparece: paciente da foto do topo + Rodrigo, Clei e Helen dos vídeos. Guardar as cópias
+- [ ] Revisar a Política de Privacidade (texto-base LGPD) com assessoria jurídica (recomendado)
 
-### Obrigatório antes de divulgar o site
-- [ ] Publicar o Apps Script e colar a URL em `APPS_SCRIPT_URL` (seção 5)
-- [ ] Conferir com o Patrick os dias e horários de agendamento (`schedule.workDays`, `startHour`, `endHour`) — hoje: seg–sex, 08:00–18:00 (mudar igual no `apps-script.gs`)
-- [ ] Validar com o Patrick todos os textos (descrições dos serviços, Sobre, FAQ)
-- [ ] Revisar a Política de Privacidade (texto-base LGPD) com assessoria jurídica
-- [ ] Ativar o GitHub Pages (seção 8)
-
-### Depois que o site estiver no ar
-- [ ] Descomentar `<link rel="canonical">` e `og:url` com o endereço do site
-- [ ] Trocar `og:image` pela URL completa (`https://…/assets/og-image.jpg`)
-- [ ] Trocar `SEU-DOMINIO` no JSON-LD (`url`, `logo`, `image`)
+### Divulgação
 - [ ] Cadastrar/atualizar o **Perfil da Empresa no Google** com o mesmo nome, endereço e telefone do site, e colocar o link do site
 - [ ] Colocar o link do site na bio do Instagram `@vianacare.belem` e no Facebook
 - [ ] Enviar o site ao Google Search Console
@@ -184,7 +182,7 @@ Os textos com `data-bind` / `data-fmt` / `data-link` no HTML são preenchidos au
 3. **Urgência:** card de urgência e barra do topo abrem a ligação (`tel:`).
 4. **Formulário:**
    - Enviar vazio → erros em cada campo.
-   - Escolher sábado/domingo → aviso de dia sem agendamento.
+   - Escolher hoje com menos de 2 h de antecedência → horários já passados não aparecem.
    - Escolher "Na clínica" → o campo de endereço some e aparece o endereço da clínica.
    - Sem `APPS_SCRIPT_URL` → mostra o botão "Enviar pelo WhatsApp" com todos os dados.
    - Com a URL configurada → evento criado na agenda + e-mail.
@@ -210,7 +208,7 @@ O código já está em **github.com/albertvian/site_vianacare**. Para colocar no
 
 > ⚠️ O repositório é **público**: qualquer pessoa pode baixar os arquivos, inclusive os vídeos e fotos dos pacientes. Se preferir, em *Settings → General → Danger Zone* dá para torná-lo privado, mas o GitHub Pages em repositório privado exige plano pago. Alternativa grátis com repositório privado: **Netlify** (conecta no GitHub ou arrasta a pasta).
 
-**Domínio próprio (opcional, ex.: `vianacare.com.br`):** registrar no **registro.br** (≈ R$ 40/ano) → em *Settings → Pages → Custom domain* digitar o domínio → no registro.br criar os registros DNS que o GitHub indicar → marcar **Enforce HTTPS**. Depois trocar o endereço nas tags da seção 6 ("Depois que o site estiver no ar").
+**Domínio próprio (opcional, ex.: `vianacare.com.br`):** registrar no **registro.br** (≈ R$ 40/ano) → em *Settings → Pages → Custom domain* digitar o domínio → no registro.br criar os registros DNS que o GitHub indicar → marcar **Enforce HTTPS**. Depois trocar `https://albertvian.github.io/site_vianacare/` pelo domínio no `index.html` (busque por `ENDEREÇO DO SITE`: canonical, og:url, og:image e JSON-LD).
 
 ---
 

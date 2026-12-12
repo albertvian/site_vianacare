@@ -1,9 +1,0 @@
-Coloque aqui os videos de depoimento:
-- depoimento-1.mp4, depoimento-2.mp4, depoimento-3.mp4
-- Formato MP4 (H.264), de preferencia na vertical, ate ~10 MB cada.
-- Capa opcional: capa-1.jpg, capa-2.jpg, capa-3.jpg
-So publique com autorizacao por escrito de quem aparece no video.
-Veja o comentario "08 · DEPOIMENTOS" no index.html.
-c:\Users\agmvi\OneDrive\Desktop\viana_care\depoimento-1.mp4.mp4
-c:\Users\agmvi\OneDrive\Desktop\viana_care\depoimento-2.mp4.mp4
-c:\Users\agmvi\OneDrive\Desktop\viana_care\depoimento-3.mp4.mp4
