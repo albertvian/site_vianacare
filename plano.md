@@ -17,7 +17,7 @@ Guia para se orientar no código, configurar o que falta e publicar o site.
 5. **Testar o agendamento de verdade** no site publicado (seção 7, item 4): marcar um horário de teste num sábado ou domingo, conferir o evento no Google Agenda e o e-mail, e depois apagar o evento.
 6. **Pegar as autorizações por escrito** de quem aparece nas fotos e vídeos.
 7. **Divulgar**: Perfil da Empresa no Google, bio do Instagram, Facebook, WhatsApp Business. Testar o link no WhatsApp (deve aparecer a imagem com a logo).
-8. (Opcional) Google Search Console, domínio próprio e revisão jurídica da Política de Privacidade.
+8. **Domínio oficial `vianacaresaude.com`**: comprar, configurar o DNS e publicar o ramo `dominio` (seção 8). Depois: Google Search Console e revisão jurídica da Política de Privacidade.
 
 ---
 
@@ -208,7 +208,30 @@ O código já está em **github.com/albertvian/site_vianacare**. Para colocar no
 
 > ⚠️ O repositório é **público**: qualquer pessoa pode baixar os arquivos, inclusive os vídeos e fotos dos pacientes. Se preferir, em *Settings → General → Danger Zone* dá para torná-lo privado, mas o GitHub Pages em repositório privado exige plano pago. Alternativa grátis com repositório privado: **Netlify** (conecta no GitHub ou arrasta a pasta).
 
-**Domínio próprio (opcional, ex.: `vianacare.com.br`):** registrar no **registro.br** (≈ R$ 40/ano) → em *Settings → Pages → Custom domain* digitar o domínio → no registro.br criar os registros DNS que o GitHub indicar → marcar **Enforce HTTPS**. Depois trocar `https://albertvian.github.io/site_vianacare/` pelo domínio no `index.html` (busque por `ENDEREÇO DO SITE`: canonical, og:url, og:image e JSON-LD).
+### Domínio oficial: `vianacaresaude.com`
+
+(`vianacare.com` e `vianacare.com.br` já pertencem a outras pessoas.)
+
+O código já está pronto no ramo **`dominio`** do Git: arquivo `CNAME` + endereço `https://vianacaresaude.com/` em canonical, og:url, og:image e JSON-LD. **Só juntar ao `main` depois do passo 3**, senão o site sai do ar.
+
+1. **Comprar o domínio** (≈ R$ 60–90/ano): Hostinger (aceita Pix, em português) ou Cloudflare (mais barato, cartão em dólar). Comprar **só o domínio**, sem hospedagem. Cadastrar **em nome da Viana Care / Patrick** e com o e-mail vianacare77@gmail.com, para o domínio ser do cliente. Ativar a proteção de privacidade (WHOIS), que costuma ser grátis.
+2. **Configurar o DNS** no painel do registrador (*DNS / Zona DNS*): apagar os registros padrão de "estacionamento" (A em `@` e CNAME em `www`) e criar:
+
+   | Tipo | Nome | Valor |
+   |---|---|---|
+   | A | `@` | `185.199.108.153` |
+   | A | `@` | `185.199.109.153` |
+   | A | `@` | `185.199.110.153` |
+   | A | `@` | `185.199.111.153` |
+   | CNAME | `www` | `albertvian.github.io` |
+
+3. **Esperar o DNS propagar** (de minutos até algumas horas). Para conferir: no PowerShell, `nslookup vianacaresaude.com` deve mostrar os IPs `185.199.x.153`.
+4. **Publicar o ramo `dominio`**: juntar ao `main` e fazer push. O arquivo `CNAME` configura o domínio no GitHub Pages sozinho.
+5. No GitHub: *Settings → Pages* → conferir se aparece `vianacaresaude.com` e "DNS check successful" → marcar **Enforce HTTPS** (pode levar até 1 hora para ficar disponível).
+6. Testar `https://vianacaresaude.com` e `https://www.vianacaresaude.com`. O endereço antigo (`albertvian.github.io/site_vianacare`) passa a redirecionar sozinho para o novo.
+7. Depois: cadastrar o site no Google Search Console e trocar o link no Perfil da Empresa no Google, no Instagram e no Facebook.
+
+> Se o repositório for transferido para uma conta do cliente no GitHub, trocar o CNAME `www` para `<usuario-do-cliente>.github.io`.
 
 ---
 
