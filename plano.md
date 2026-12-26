@@ -8,7 +8,7 @@ Guia para se orientar no código, configurar o que falta e publicar o site.
 
 ## 0. Próximos passos (em ordem)
 
-**Site no ar:** https://albertvian.github.io/site_vianacare/
+**Site no ar:** https://vianacaresaude.com/
 
 1. ✅ Site publicado no GitHub Pages.
 2. ✅ Agendamento ligado ao Google Agenda (URL `/exec` no `index.html`), todos os dias, 08:00–18:00.
@@ -17,7 +17,7 @@ Guia para se orientar no código, configurar o que falta e publicar o site.
 5. **Testar o agendamento de verdade** no site publicado (seção 7, item 4): marcar um horário de teste num sábado ou domingo, conferir o evento no Google Agenda e o e-mail, e depois apagar o evento.
 6. **Pegar as autorizações por escrito** de quem aparece nas fotos e vídeos.
 7. **Divulgar**: Perfil da Empresa no Google, bio do Instagram, Facebook, WhatsApp Business. Testar o link no WhatsApp (deve aparecer a imagem com a logo).
-8. **Domínio oficial `vianacaresaude.com`**: comprar, configurar o DNS e publicar o ramo `dominio` (seção 8). Depois: Google Search Console e revisão jurídica da Política de Privacidade.
+8. ✅ Domínio oficial `vianacaresaude.com` comprado (Hostinger, vence em 26/12/2027), com DNS configurado e publicado. **Falta:** Google Search Console e revisão jurídica da Política de Privacidade.
 
 ---
 
